@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# ML
+outputs/
+checkpoints/
+wandb/
+cache/
+
+# IDE
+.vscode/
+.idea/
