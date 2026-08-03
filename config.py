@@ -81,3 +81,20 @@ PERTURBATION_TYPES = [
     "keyboard_noise",
     "repetition_noise",
 ]
+
+# ──────────────────────────────────────────────
+# Robustness-Aware Fine-Tuning Settings
+# ──────────────────────────────────────────────
+ROBUST_MODEL_DIR = os.path.join(OUTPUT_DIR, "robust_lora_model")
+os.makedirs(ROBUST_MODEL_DIR, exist_ok=True)
+
+# Only augment with perturbations that caused measurable damage
+AUGMENTATION_PERTURBATIONS = [
+    "typos",
+    "truncation",
+    "keyboard_noise",
+    "repetition_noise",
+]
+AUGMENTATION_RATIO = 1.0  # 1 perturbed copy per original sample
+AUGMENTATION_INTENSITY_RANGE = (0.1, 0.3)  # Variable intensity per sample
+
