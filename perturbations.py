@@ -7,6 +7,7 @@ These simulate noisy, adversarial, and real-world input degradation.
 import random
 import string
 import re
+from functools import lru_cache
 
 # ──────────────────────────────────────────────
 # Keyboard layout for adjacent-key noise
@@ -97,24 +98,33 @@ def perturb_synonym_swap(text, intensity=0.3):
     """
     Replace words with WordNet synonyms using nlpaug.
     This is the standard approach in NLP robustness research.
-    """
-    try:
-        import nlpaug.augmenter.word as naw
 
-        aug = naw.SynonymAug(
-            aug_src="wordnet",
-            aug_p=intensity,
-            aug_min=1,
-            aug_max=max(1, int(len(text.split()) * intensity)),
-        )
-        augmented = aug.augment(text)
-        # nlpaug may return a list
-        if isinstance(augmented, list):
-            return augmented[0] if augmented else text
-        return augmented
-    except Exception:
-        # Fallback: return original if nlpaug fails
-        return text
+    Errors are deliberately not caught: a silent fallback to the original
+    text reports a false "0% accuracy drop" when NLTK data is missing.
+    """
+    import nlpaug.augmenter.word as naw
+
+    _ensure_nltk_data()
+    aug = naw.SynonymAug(
+        aug_src="wordnet",
+        aug_p=intensity,
+        aug_min=1,
+        aug_max=max(1, int(len(text.split()) * intensity)),
+    )
+    augmented = aug.augment(text)
+    # nlpaug may return a list
+    if isinstance(augmented, list):
+        return augmented[0] if augmented else text
+    return augmented
+
+
+@lru_cache(maxsize=None)
+def _ensure_nltk_data():
+    """Download the NLTK resources that synonym swapping needs, once."""
+    import nltk
+
+    for resource in ("wordnet", "omw-1.4", "averaged_perceptron_tagger_eng"):
+        nltk.download(resource, quiet=True)
 
 
 def perturb_truncation(text, intensity=0.3):
@@ -223,10 +233,7 @@ def apply_perturbation(texts, perturbation_name, intensity=0.3, seed=42):
 
     perturbed = []
     for text in texts:
-        try:
-            perturbed.append(perturb_fn(text, intensity=intensity))
-        except Exception:
-            perturbed.append(text)  # Fallback to original on error
+        perturbed.append(perturb_fn(text, intensity=intensity))
 
     return perturbed
 

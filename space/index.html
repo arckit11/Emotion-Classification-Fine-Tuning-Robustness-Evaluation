@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tweet emotion classifier</title>
+<style>
+  :root { --bg:#fff; --fg:#1a1a1a; --muted:#666; --line:#ddd; --bar:#3b6fd4; --track:#eee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14161a; --fg:#eaeaea; --muted:#9aa0a6; --line:#333840; --bar:#6c9bf2; --track:#262a31; }
+  }
+  body { background:var(--bg); color:var(--fg); font:16px/1.5 system-ui, sans-serif; max-width:640px; margin:0 auto; padding:24px 16px; }
+  h1 { font-size:1.5rem; margin:0 0 4px; }
+  p { color:var(--muted); margin:4px 0 16px; }
+  textarea { width:100%; box-sizing:border-box; min-height:90px; font:inherit; padding:10px; background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:8px; }
+  button { font:inherit; font-size:.85rem; margin:6px 6px 0 0; padding:4px 10px; background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:999px; cursor:pointer; }
+  label { display:block; margin:20px 0 4px; }
+  input[type=range] { width:100%; }
+  #seen { border-left:3px solid var(--line); padding-left:10px; color:var(--muted); min-height:1.5em; overflow-wrap:anywhere; }
+  .row { display:grid; grid-template-columns:80px 1fr 52px; gap:10px; align-items:center; margin:8px 0; }
+  .track { background:var(--track); border-radius:4px; height:14px; overflow:hidden; }
+  .fill { background:var(--bar); height:100%; width:0; transition:width .2s; }
+  .pct { text-align:right; font-variant-numeric:tabular-nums; }
+  footer { margin-top:24px; font-size:.85rem; color:var(--muted); }
+  a { color:var(--bar); }
+</style>
+</head>
+<body>
+<h1>Tweet emotion classifier</h1>
+<p>DistilBERT, trained to cope with noisy and cut-off text. Labels: anger, joy, optimism, sadness. The model runs in your browser; your text is not sent anywhere.</p>
+
+<textarea id="text" aria-label="Text to classify">Cannot wait for the weekend, this is going to be so much fun</textarea>
+<div id="examples"></div>
+
+<label for="cut">Cut off the end of the text: <strong id="cutValue">0%</strong> of words</label>
+<input type="range" id="cut" min="0" max="70" step="5" value="0">
+<div id="seen" aria-live="polite"></div>
+
+<div id="status" role="status"><p>Loading the model (first visit downloads it)…</p></div>
+<div id="results"></div>
+
+<footer>
+  <a href="https://huggingface.co/__MODEL_ID__">Model card and evaluation</a>.
+  The model has only these four labels, so neutral text is still assigned one of them.
+  It was trained on English tweets.
+</footer>
+
+<script type="module">
+import { pipeline } from "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2";
+
+const MODEL_ID = "__MODEL_ID__";
+const DTYPE = "__DTYPE__";
+const LABELS = ["anger", "joy", "optimism", "sadness"];
+const EXAMPLES = [
+  "Cannot wait for the weekend, this is going to be so much fun",
+  "Third time my order got cancelled. Absolutely done with this company",
+  "Missing my grandma a lot today",
+  "Rough week, but tomorrow is a fresh start and I know we can do this",
+];
+
+const $ = (id) => document.getElementById(id);
+const bars = {};
+for (const label of LABELS) {
+  const row = document.createElement("div");
+  row.className = "row";
+  row.innerHTML = `<span>${label}</span><div class="track"><div class="fill"></div></div><span class="pct">–</span>`;
+  $("results").append(row);
+  bars[label] = { fill: row.querySelector(".fill"), pct: row.querySelector(".pct") };
+}
+for (const example of EXAMPLES) {
+  const button = document.createElement("button");
+  button.textContent = example.length > 36 ? example.slice(0, 34) + "…" : example;
+  button.onclick = () => { $("text").value = example; update(); };
+  $("examples").append(button);
+}
+
+let classifier, latest = 0;
+
+// Same rule as the evaluation: keep the first words, drop the rest.
+function truncated() {
+  const words = $("text").value.trim().split(/\s+/).filter(Boolean);
+  const frac = Number($("cut").value) / 100;
+  if (words.length <= 1) return words.join(" ");
+  return words.slice(0, Math.max(1, Math.floor(words.length * (1 - frac)))).join(" ");
+}
+
+async function update() {
+  $("cutValue").textContent = `${$("cut").value}%`;
+  const text = truncated();
+  $("seen").textContent = text ? `Model sees: ${text}` : "";
+  if (!classifier) return;
+  const request = ++latest;
+  const scores = text ? await classifier(text, { top_k: null }) : [];
+  if (request !== latest) return;  // a newer keystroke already replaced this one
+  for (const label of LABELS) {
+    const found = scores.find((s) => s.label === label);
+    bars[label].fill.style.width = found ? `${found.score * 100}%` : "0";
+    bars[label].pct.textContent = found ? `${(found.score * 100).toFixed(0)}%` : "–";
+  }
+}
+
+$("text").addEventListener("input", update);
+$("cut").addEventListener("input", update);
+update();
+
+try {
+  classifier = await pipeline("text-classification", MODEL_ID, { dtype: DTYPE });
+  $("status").textContent = "";
+  await update();
+} catch (error) {
+  console.error(error);
+  $("status").textContent = `Could not load the model: ${error.message}`;
+}
+</script>
+</body>
+</html>
