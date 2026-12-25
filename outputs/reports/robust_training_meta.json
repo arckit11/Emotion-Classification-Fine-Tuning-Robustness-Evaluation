@@ -1,0 +1,33 @@
+{
+  "model": "distilbert-base-uncased",
+  "type": "robust_lora_finetuned",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_targets": [
+    "q_lin",
+    "v_lin"
+  ],
+  "learning_rate": 0.0002,
+  "num_epochs_configured": 10,
+  "num_epochs_actual": 6.0,
+  "batch_size": 16,
+  "final_train_loss": 0.5433921893827276,
+  "trainable_params": 888580,
+  "total_params": 67845128,
+  "augmentation": {
+    "n_original": 3257,
+    "n_perturbed": 3257,
+    "n_total": 6514,
+    "perturbation_counts": {
+      "typos": 859,
+      "keyboard_noise": 761,
+      "truncation": 798,
+      "repetition_noise": 839
+    },
+    "augmentation_ratio": 1.0,
+    "intensity_range": [
+      0.1,
+      0.3
+    ]
+  }
+}

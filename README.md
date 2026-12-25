@@ -1,22 +1,25 @@
-# Fine-Tuned Emotion Classifier with Robustness Evaluation & Robustness-Aware Retraining
+# Tweet Emotion Classification: Fine-Tuning and Robustness Evaluation
 
-A LoRA fine-tuned DistilBERT model for tweet emotion classification, accompanied by a comprehensive adversarial robustness evaluation harness and a **robustness-aware retraining pipeline** that completes the **diagnose → hypothesize → fix → re-measure** loop.
-
----
-
-## 🎯 Project Highlights
-
-1. **Parameter-Efficient Fine-Tuning**: LoRA (Low-Rank Adaptation) adapting only **1.31% of total parameters** (888,580 / 67.8M).
-2. **Robustness Evaluation Harness**: Systematically tests model degradation against 7 real-world noise types.
-3. **Robustness-Aware Retraining**: Data augmentation targeting damaging noise types, reducing degradation by **10.1%** while increasing clean test accuracy to **80.86%**.
-
----
-
-## 🧪 Model comparison and truncation recovery
+Classifies tweets as anger, joy, optimism or sadness (TweetEval). The project compares TF-IDF, LoRA and full fine-tuning of DistilBERT, measures how accuracy degrades on noisy text, and tests how much retraining on noisy text wins back.
 
 **Demo:** [tweet-emotion-classifier](https://huggingface.co/spaces/ArKt026/tweet-emotion-classifier) · **Model:** [distilbert-tweet-emotion-robust](https://huggingface.co/ArKt026/distilbert-tweet-emotion-robust)
 
-TF-IDF, LoRA and full fine-tuning, each trained with five data recipes and five seeds. Learning rates and recipes were chosen on the validation split.
+---
+
+## 🎯 Findings
+
+All figures are test accuracy, averaged over 5 seeds.
+
+1. **LoRA matches full fine-tuning on clean text** (80.5% and 80.3%) while training 888,580 parameters instead of about 67M. TF-IDF + logistic regression reaches 69.2%.
+2. **Truncation is the most damaging noise in the original evaluation.** Cutting the last 29% of words took the original LoRA checkpoint from 80.44% to 61.08%, a 19.4-point drop.
+3. **Retraining on noisy text recovers little of it.** The best recipe by validation averages 63.1%, which is 2.0 points (11%) of the drop. Against the same model trained on clean text the gain is 1.3 points, and clean accuracy falls by 0.6.
+4. **Noise augmentation costs clean accuracy.** It helps with some kinds of noise, but none of the noisy recipes raised clean accuracy for either DistilBERT variant.
+
+---
+
+## 📊 Model comparison
+
+Each model was trained with five data recipes and five seeds. Learning rates and recipes were chosen on the validation split.
 
 ### Truncation recovery
 
@@ -58,63 +61,35 @@ Accuracy (%), mean over seeds.
 | cut_front | 64.8 | 73.4 | 73.6 | 72.6 |
 | cut_midword | 58.5 | 63.7 | 62.9 | 64.9 |
 
-**What this shows**
+TF-IDF starts below the original checkpoint, so its recovery figures are negative. Noisy retraining did not help it on truncated text.
 
-* LoRA and full fine-tuning are effectively tied on clean text (80.5% and 80.3%). TF-IDF is about 11 points behind.
-* Noisy retraining recovers **2.0 of the 19.4 points (11%)** on average. Against the same model trained on clean text the gain is 1.3 points, at a cost of 0.7 points of clean accuracy.
-* A model trained only on truncated text reaches 63.8%, so most of the drop appears to be lost information rather than something augmentation can repair.
-* The published checkpoint is the seed chosen on validation (46). It scores 78.2% clean and 62.6% truncated (8% recovery), below the five-seed average.
+A model trained only on truncated text reaches 63.8% on truncated tweets, so much of the loss appears to be missing information rather than something augmentation can repair.
 
-> The sections below describe the earlier single-run LoRA pipeline. Their synonym-swap row has been corrected: a missing NLTK resource had silently left the text unchanged, which showed as a 0.00% drop. Plots in `outputs/plots/` made before this fix still show the old value.
+**The published checkpoint** is the seed (46) with the best validation score. It scores 78.2% clean and 62.6% truncated (8% recovery), below the five-seed average.
 
 ---
 
-## 🔁 Closed-Loop Engineering Workflow
+## 🔁 The original noise augmentation, re-measured
 
-```
-┌─────────────────┐      ┌─────────────────┐      ┌─────────────────┐      ┌─────────────────┐
-│   1. DIAGNOSE   │ ───> │ 2. HYPOTHESIZE  │ ───> │     3. FIX      │ ───> │  4. RE-MEASURE   │
-│ Identified top  │      │ Targeted data   │      │ Retrained LoRA  │      │ Re-eval on noise│
-│ 4 noise threats │      │ augmentation    │      │ on clean + noise│      │ harness; +10.1% │
-│ (drops up to 19%)      │ will build noise│      │ (1:1 ratio)     │      │ drop reduction  │
-└─────────────────┘      └─────────────────┘      └─────────────────┘      └─────────────────┘
-```
+`train_robust.py` adds one perturbed copy of each training tweet (typos, truncation, keyboard noise or repetition noise). This README used to report that it raised clean accuracy from 80.44% to 80.86% and cut the average drop on those four noise types by 10.1%. Those figures came from one run of each model and did not hold up.
 
----
+LoRA over 5 seeds, at the validation-chosen learning rate of 5e-4 (`train_robust.py` itself uses 2e-4):
 
-## 📊 Performance Comparison Summary
+| Test condition | Targeted? | Clean training | With noise mix | Change |
+|---|:---:|---|---|---|
+| Clean | — | 80.5 | 79.3 | **-1.2** |
+| Truncation | ✅ | 62.4 | 61.9 | -0.5 |
+| Typos | ✅ | 74.3 | 73.8 | -0.4 |
+| Keyboard noise | ✅ | 65.2 | 66.7 | +1.5 |
+| Repetition noise | ✅ | 73.9 | 74.8 | +0.8 |
+| Synonym swap | ❌ | 76.3 | 76.1 | -0.2 |
+| Emoji injection | ❌ | 77.7 | 77.5 | -0.2 |
 
-### 1. Clean Test Performance
+* Clean accuracy was lower with the noise mix in all five seeds.
+* Keyboard and repetition noise improved in all five seeds. Truncation and typos did not improve on average.
+* Averaged over the four targeted noise types, accuracy rose by about 0.4 points. The *drop* from clean looks smaller mostly because clean accuracy fell.
 
-| Model Variant | Clean Accuracy | F1 (Macro) | F1 (Weighted) | Trainable Params |
-|:--------------|:--------------:|:----------:|:-------------:|:----------------:|
-| Baseline (Random Head) | 24.84% | 14.27% | 13.45% | 0 (untrained) |
-| Original LoRA | 80.44% | 76.73% | 80.41% | 888,580 (1.31%) |
-| **Robust LoRA (Augmented)** | **80.86%** | **77.11%** | **80.84%** | 888,580 (1.31%) |
-
----
-
-### 2. Robustness Under Noise (Side-by-Side Comparison)
-
-| Noise Perturbation | Targeted? | Original Acc | Robust Acc | Orig Drop | Robust Drop | Net Gain / Drop Reduction |
-|:-------------------|:---------:|:------------:|:----------:|:---------:|:-----------:|:-------------------------:|
-| **Clean Reference** | — | 80.44% | **80.86%** | 0.00% | 0.00% | **+0.42%** |
-| **Repetition Noise** | ✅ | 73.75% | **76.14%** | -6.69% | -4.71% | **+1.97%** (+29.5% rel) |
-| **Truncation** | ✅ | 61.08% | **62.63%** | -19.35% | -18.23% | **+1.13%** (+5.8% rel) |
-| **Keyboard Noise** | ✅ | 66.36% | **67.77%** | -14.07% | -13.09% | **+0.99%** (+7.0% rel) |
-| **Typos** | ✅ | 74.60% | **75.58%** | -5.84% | -5.28% | **+0.56%** (+9.6% rel) |
-| **Case Changes** | ❌ | 80.44% | **80.86%** | 0.00% | 0.00% | **+0.42%** |
-| **Synonym Swap** | ❌ | 76.64% | 76.57% | -3.80% | -4.29% | -0.07% |
-| **Emoji Injection** | ❌ | 79.10% | **78.11%** | -1.34% | -2.74% | -1.41% |
-
----
-
-## 🔬 Failure Analysis & Insights
-
-1. **Why Clean Accuracy Improved (+0.42%)**: Training on perturbed text acted as a regularizer, preventing overfitting on minor pattern artifacts and yielding better generalization on the clean test set.
-2. **Repetition Noise (+1.97% gain)**: Character duplication (`"greeeat"`, `"soooo"`) benefited most from data augmentation because the model learned to map repeated subwords back to core semantic features.
-3. **Truncation Resilience (+1.13% gain)**: Exposing the model to cut-off text forced it to rely on early emotional cues rather than strictly relying on trailing clauses.
-4. **Keyboard Noise & Typos (+0.99% & +0.56% gain)**: Subword tokenization limits full robustness to out-of-vocabulary character noise, but augmentation still reduced accuracy drops meaningfully.
+Synonym swap was also wrong in the earlier results: a missing NLTK resource left the text unchanged, which showed as a 0.00% drop. That is fixed, and the reports and plots have been regenerated.
 
 ---
 
@@ -143,11 +118,13 @@ Accuracy (%), mean over seeds.
 ├── space/                 # Static browser demo
 ├── requirements.txt       # Dependencies
 └── outputs/
-    ├── lora_model/        # Original LoRA adapter weights
-    ├── robust_lora_model/ # Robust LoRA adapter weights
-    ├── plots/             # Visualizations (confusion matrices, comparison charts, heatmaps)
-    └── reports/           # JSON reports (eval metrics, comparison report)
+    ├── reports/           # Result files (committed)
+    └── plots/             # Plots from the single-run pipeline (committed)
 ```
+
+Model weights and checkpoints are written under `outputs/` too but are not committed.
+
+In `outputs/reports/`, `experiments.json` (every run), `comparison.md` (the tables above) and `onnx_parity.json` (the published model) belong to the 5-seed comparison. The other files, and the plots, come from the single-run pipeline.
 
 ---
 
@@ -161,7 +138,7 @@ pip install -r requirements.txt
 # 2. Run the complete original pipeline (baseline, training, clean & robustness eval)
 python run_all.py
 
-# 3. Run the robustness-aware pipeline (augmentation, robust training, comparative eval)
+# 3. Run the single-run augmentation pipeline (augmentation, training, comparative eval)
 python run_robust.py
 
 # 4. Compare models and measure truncation recovery (about 2.5 hours on an RTX 4050)

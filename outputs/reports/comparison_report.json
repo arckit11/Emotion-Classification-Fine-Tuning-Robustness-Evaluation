@@ -1,0 +1,82 @@
+{
+  "clean_accuracy": {
+    "original": 0.8043631245601689,
+    "robust": 0.8085855031667839,
+    "delta": 0.004222378606615007
+  },
+  "clean_f1_macro": {
+    "original": 0.7673390133113858,
+    "robust": 0.7711367983252536,
+    "delta": 0.0037977850138678493
+  },
+  "perturbation_comparison": {
+    "typos": {
+      "original_accuracy": 0.7459535538353272,
+      "robust_accuracy": 0.7558057705840957,
+      "original_accuracy_drop": 0.05840957072484165,
+      "robust_accuracy_drop": 0.0527797325826882,
+      "drop_reduction": 0.005629838142153454,
+      "targeted": true
+    },
+    "case_changes": {
+      "original_accuracy": 0.8043631245601689,
+      "robust_accuracy": 0.8085855031667839,
+      "original_accuracy_drop": 0.0,
+      "robust_accuracy_drop": 0.0,
+      "drop_reduction": 0.0,
+      "targeted": false
+    },
+    "synonym_swap": {
+      "original_accuracy": 0.7663617171006334,
+      "robust_accuracy": 0.7656579873328642,
+      "original_accuracy_drop": 0.03800140745953551,
+      "robust_accuracy_drop": 0.04292751583391974,
+      "drop_reduction": -0.0049261083743842304,
+      "targeted": false
+    },
+    "truncation": {
+      "original_accuracy": 0.6108374384236454,
+      "robust_accuracy": 0.6263194933145672,
+      "original_accuracy_drop": 0.19352568613652354,
+      "robust_accuracy_drop": 0.18226600985221675,
+      "drop_reduction": 0.011259676284306797,
+      "targeted": true
+    },
+    "emoji_injection": {
+      "original_accuracy": 0.7909922589725545,
+      "robust_accuracy": 0.7811400422237861,
+      "original_accuracy_drop": 0.013370865587614356,
+      "robust_accuracy_drop": 0.027445460942997824,
+      "drop_reduction": -0.014074595355383468,
+      "targeted": false
+    },
+    "keyboard_noise": {
+      "original_accuracy": 0.6636171710063336,
+      "robust_accuracy": 0.6776917663617171,
+      "original_accuracy_drop": 0.14074595355383535,
+      "robust_accuracy_drop": 0.13089373680506677,
+      "drop_reduction": 0.009852216748768572,
+      "targeted": true
+    },
+    "repetition_noise": {
+      "original_accuracy": 0.7375087966220971,
+      "robust_accuracy": 0.7614356087262492,
+      "original_accuracy_drop": 0.06685432793807178,
+      "robust_accuracy_drop": 0.047149894440534745,
+      "drop_reduction": 0.019704433497537033,
+      "targeted": true
+    }
+  },
+  "summary": {
+    "targeted_perturbations": [
+      "typos",
+      "truncation",
+      "keyboard_noise",
+      "repetition_noise"
+    ],
+    "original_avg_drop": 0.11488388458831808,
+    "robust_avg_drop": 0.10327234342012662,
+    "relative_improvement_pct": 10.107197549770335,
+    "clean_accuracy_preserved": true
+  }
+}

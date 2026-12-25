@@ -5,7 +5,10 @@ __pycache__/
 .env
 
 # ML
-outputs/
+# Keep result files; ignore model weights and checkpoints
+outputs/*
+!outputs/reports/
+!outputs/plots/
 checkpoints/
 wandb/
 cache/

@@ -1,0 +1,16 @@
+{
+  "model": "distilbert-base-uncased",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_targets": [
+    "q_lin",
+    "v_lin"
+  ],
+  "learning_rate": 0.0002,
+  "num_epochs_configured": 10,
+  "num_epochs_actual": 10.0,
+  "batch_size": 16,
+  "final_train_loss": 0.4523290839849734,
+  "trainable_params": 888580,
+  "total_params": 67845128
+}

@@ -1,0 +1,100 @@
+{
+ "model.onnx": {
+  "megabytes": 267.9,
+  "test": {
+   "clean": {
+    "accuracy": 0.7818437719915552,
+    "f1_macro": 0.7402786021138317
+   },
+   "typos": {
+    "accuracy": 0.7283603096410978,
+    "f1_macro": 0.6867751190554017
+   },
+   "case_changes": {
+    "accuracy": 0.7818437719915552,
+    "f1_macro": 0.7402786021138317
+   },
+   "synonym_swap": {
+    "accuracy": 0.7466572836030964,
+    "f1_macro": 0.7044076009686572
+   },
+   "truncation": {
+    "accuracy": 0.6263194933145672,
+    "f1_macro": 0.5755174503379847
+   },
+   "emoji_injection": {
+    "accuracy": 0.7635467980295566,
+    "f1_macro": 0.7058757204548763
+   },
+   "keyboard_noise": {
+    "accuracy": 0.6769880365939479,
+    "f1_macro": 0.6220436324643939
+   },
+   "repetition_noise": {
+    "accuracy": 0.7494722026741731,
+    "f1_macro": 0.6981820484480059
+   },
+   "cut_50pct": {
+    "accuracy": 0.5791695988740324,
+    "f1_macro": 0.5331272161679327
+   },
+   "cut_front": {
+    "accuracy": 0.7206192821956369,
+    "f1_macro": 0.6640357618561719
+   },
+   "cut_midword": {
+    "accuracy": 0.6439127375087966,
+    "f1_macro": 0.5893831392018642
+   }
+  }
+ },
+ "model_quantized.onnx": {
+  "megabytes": 67.6,
+  "test": {
+   "clean": {
+    "accuracy": 0.7832512315270936,
+    "f1_macro": 0.7395074866879513
+   },
+   "typos": {
+    "accuracy": 0.7297677691766362,
+    "f1_macro": 0.6848884059561167
+   },
+   "case_changes": {
+    "accuracy": 0.7832512315270936,
+    "f1_macro": 0.7395074866879513
+   },
+   "synonym_swap": {
+    "accuracy": 0.7487684729064039,
+    "f1_macro": 0.7036789662148599
+   },
+   "truncation": {
+    "accuracy": 0.6249120337790288,
+    "f1_macro": 0.5716880893183911
+   },
+   "emoji_injection": {
+    "accuracy": 0.7621393384940183,
+    "f1_macro": 0.7044572124078053
+   },
+   "keyboard_noise": {
+    "accuracy": 0.6776917663617171,
+    "f1_macro": 0.6255096806779625
+   },
+   "repetition_noise": {
+    "accuracy": 0.7473610133708656,
+    "f1_macro": 0.6938055236366899
+   },
+   "cut_50pct": {
+    "accuracy": 0.5833919774806474,
+    "f1_macro": 0.5363929980024467
+   },
+   "cut_front": {
+    "accuracy": 0.7206192821956369,
+    "f1_macro": 0.6643824546486732
+   },
+   "cut_midword": {
+    "accuracy": 0.6509500351864884,
+    "f1_macro": 0.5971040130367931
+   }
+  }
+ }
+}

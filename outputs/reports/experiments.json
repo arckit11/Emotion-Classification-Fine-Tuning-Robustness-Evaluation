@@ -1,0 +1,4980 @@
+{
+ "tune": {
+  "lora/0.0001/42": {
+   "val_f1": 0.7282778131778727,
+   "lr": 0.0001,
+   "best_epoch": 7,
+   "trainable_params": 888580
+  },
+  "lora/0.0001/43": {
+   "val_f1": 0.73111942104285,
+   "lr": 0.0001,
+   "best_epoch": 8,
+   "trainable_params": 888580
+  },
+  "lora/0.0002/42": {
+   "val_f1": 0.7354908377789253,
+   "lr": 0.0002,
+   "best_epoch": 10,
+   "trainable_params": 888580
+  },
+  "lora/0.0002/43": {
+   "val_f1": 0.7456167833546564,
+   "lr": 0.0002,
+   "best_epoch": 8,
+   "trainable_params": 888580
+  },
+  "lora/0.0005/42": {
+   "val_f1": 0.7484009905253413,
+   "lr": 0.0005,
+   "best_epoch": 2,
+   "trainable_params": 888580
+  },
+  "lora/0.0005/43": {
+   "val_f1": 0.7543545616897441,
+   "lr": 0.0005,
+   "best_epoch": 7,
+   "trainable_params": 888580
+  },
+  "full/2e-05/42": {
+   "val_f1": 0.7526547156772748,
+   "lr": 2e-05,
+   "best_epoch": 5,
+   "trainable_params": 66956548
+  },
+  "full/2e-05/43": {
+   "val_f1": 0.7708359181141439,
+   "lr": 2e-05,
+   "best_epoch": 6,
+   "trainable_params": 66956548
+  },
+  "lora/0.001/42": {
+   "val_f1": 0.7436278532660753,
+   "lr": 0.001,
+   "best_epoch": 2,
+   "trainable_params": 888580
+  },
+  "lora/0.001/43": {
+   "val_f1": 0.723965134633153,
+   "lr": 0.001,
+   "best_epoch": 3,
+   "trainable_params": 888580
+  },
+  "lora/0.002/42": {
+   "val_f1": 0.7229984383753878,
+   "lr": 0.002,
+   "best_epoch": 9,
+   "trainable_params": 888580
+  },
+  "lora/0.002/43": {
+   "val_f1": 0.6937647247804669,
+   "lr": 0.002,
+   "best_epoch": 3,
+   "trainable_params": 888580
+  },
+  "full/1e-05/42": {
+   "val_f1": 0.7392467167327652,
+   "lr": 1e-05,
+   "best_epoch": 3,
+   "trainable_params": 66956548
+  },
+  "full/1e-05/43": {
+   "val_f1": 0.7530220710675457,
+   "lr": 1e-05,
+   "best_epoch": 6,
+   "trainable_params": 66956548
+  },
+  "full/3e-05/42": {
+   "val_f1": 0.7461020198076035,
+   "lr": 3e-05,
+   "best_epoch": 3,
+   "trainable_params": 66956548
+  },
+  "full/3e-05/43": {
+   "val_f1": 0.7534414389750802,
+   "lr": 3e-05,
+   "best_epoch": 6,
+   "trainable_params": 66956548
+  },
+  "full/5e-05/42": {
+   "val_f1": 0.7375267659402189,
+   "lr": 5e-05,
+   "best_epoch": 5,
+   "trainable_params": 66956548
+  },
+  "full/5e-05/43": {
+   "val_f1": 0.7667248034138856,
+   "lr": 5e-05,
+   "best_epoch": 3,
+   "trainable_params": 66956548
+  },
+  "full/0.0001/42": {
+   "val_f1": 0.7166496041783683,
+   "lr": 0.0001,
+   "best_epoch": 1,
+   "trainable_params": 66956548
+  },
+  "full/0.0001/43": {
+   "val_f1": 0.7334432307097826,
+   "lr": 0.0001,
+   "best_epoch": 5,
+   "trainable_params": 66956548
+  }
+ },
+ "best_lr": {
+  "lora": 0.0005,
+  "full": 2e-05
+ },
+ "runs": {
+  "tfidf/clean/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6898395721925134,
+     "f1_macro": 0.6296715901469423
+    },
+    "truncation": {
+     "accuracy": 0.5641711229946524,
+     "f1_macro": 0.47312985477879094
+    }
+   },
+   "selection": 0.6296715901469423,
+   "test": {
+    "clean": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "typos": {
+     "accuracy": 0.6826178747361014,
+     "f1_macro": 0.6139823761275907
+    },
+    "case_changes": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "synonym_swap": {
+     "accuracy": 0.6593947923997185,
+     "f1_macro": 0.5891047116278053
+    },
+    "truncation": {
+     "accuracy": 0.5622800844475722,
+     "f1_macro": 0.4786810406695562
+    },
+    "emoji_injection": {
+     "accuracy": 0.6966924700914848,
+     "f1_macro": 0.6251221225348991
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.5558548271975958
+    },
+    "repetition_noise": {
+     "accuracy": 0.6847290640394089,
+     "f1_macro": 0.6096099767833314
+    },
+    "cut_50pct": {
+     "accuracy": 0.5404644616467277,
+     "f1_macro": 0.45546975906642895
+    },
+    "cut_front": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5711686103424496
+    },
+    "cut_midword": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.4977875285172878
+    }
+   },
+   "info": {
+    "C": 10,
+    "class_weight": null
+   },
+   "seconds": 71.3
+  },
+  "tfidf/clean/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6898395721925134,
+     "f1_macro": 0.6296715901469423
+    },
+    "truncation": {
+     "accuracy": 0.5641711229946524,
+     "f1_macro": 0.47312985477879094
+    }
+   },
+   "selection": 0.6296715901469423,
+   "test": {
+    "clean": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "typos": {
+     "accuracy": 0.6826178747361014,
+     "f1_macro": 0.6139823761275907
+    },
+    "case_changes": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "synonym_swap": {
+     "accuracy": 0.6593947923997185,
+     "f1_macro": 0.5891047116278053
+    },
+    "truncation": {
+     "accuracy": 0.5622800844475722,
+     "f1_macro": 0.4786810406695562
+    },
+    "emoji_injection": {
+     "accuracy": 0.6966924700914848,
+     "f1_macro": 0.6251221225348991
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.5558548271975958
+    },
+    "repetition_noise": {
+     "accuracy": 0.6847290640394089,
+     "f1_macro": 0.6096099767833314
+    },
+    "cut_50pct": {
+     "accuracy": 0.5404644616467277,
+     "f1_macro": 0.45546975906642895
+    },
+    "cut_front": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5711686103424496
+    },
+    "cut_midword": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.4977875285172878
+    }
+   },
+   "info": {
+    "C": 10,
+    "class_weight": null
+   },
+   "seconds": 71.7
+  },
+  "tfidf/clean/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6898395721925134,
+     "f1_macro": 0.6296715901469423
+    },
+    "truncation": {
+     "accuracy": 0.5641711229946524,
+     "f1_macro": 0.47312985477879094
+    }
+   },
+   "selection": 0.6296715901469423,
+   "test": {
+    "clean": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "typos": {
+     "accuracy": 0.6826178747361014,
+     "f1_macro": 0.6139823761275907
+    },
+    "case_changes": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "synonym_swap": {
+     "accuracy": 0.6593947923997185,
+     "f1_macro": 0.5891047116278053
+    },
+    "truncation": {
+     "accuracy": 0.5622800844475722,
+     "f1_macro": 0.4786810406695562
+    },
+    "emoji_injection": {
+     "accuracy": 0.6966924700914848,
+     "f1_macro": 0.6251221225348991
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.5558548271975958
+    },
+    "repetition_noise": {
+     "accuracy": 0.6847290640394089,
+     "f1_macro": 0.6096099767833314
+    },
+    "cut_50pct": {
+     "accuracy": 0.5404644616467277,
+     "f1_macro": 0.45546975906642895
+    },
+    "cut_front": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5711686103424496
+    },
+    "cut_midword": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.4977875285172878
+    }
+   },
+   "info": {
+    "C": 10,
+    "class_weight": null
+   },
+   "seconds": 76.5
+  },
+  "tfidf/clean/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6898395721925134,
+     "f1_macro": 0.6296715901469423
+    },
+    "truncation": {
+     "accuracy": 0.5641711229946524,
+     "f1_macro": 0.47312985477879094
+    }
+   },
+   "selection": 0.6296715901469423,
+   "test": {
+    "clean": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "typos": {
+     "accuracy": 0.6826178747361014,
+     "f1_macro": 0.6139823761275907
+    },
+    "case_changes": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "synonym_swap": {
+     "accuracy": 0.6593947923997185,
+     "f1_macro": 0.5891047116278053
+    },
+    "truncation": {
+     "accuracy": 0.5622800844475722,
+     "f1_macro": 0.4786810406695562
+    },
+    "emoji_injection": {
+     "accuracy": 0.6966924700914848,
+     "f1_macro": 0.6251221225348991
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.5558548271975958
+    },
+    "repetition_noise": {
+     "accuracy": 0.6847290640394089,
+     "f1_macro": 0.6096099767833314
+    },
+    "cut_50pct": {
+     "accuracy": 0.5404644616467277,
+     "f1_macro": 0.45546975906642895
+    },
+    "cut_front": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5711686103424496
+    },
+    "cut_midword": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.4977875285172878
+    }
+   },
+   "info": {
+    "C": 10,
+    "class_weight": null
+   },
+   "seconds": 77.9
+  },
+  "tfidf/clean/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6898395721925134,
+     "f1_macro": 0.6296715901469423
+    },
+    "truncation": {
+     "accuracy": 0.5641711229946524,
+     "f1_macro": 0.47312985477879094
+    }
+   },
+   "selection": 0.6296715901469423,
+   "test": {
+    "clean": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "typos": {
+     "accuracy": 0.6826178747361014,
+     "f1_macro": 0.6139823761275907
+    },
+    "case_changes": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.622109629639278
+    },
+    "synonym_swap": {
+     "accuracy": 0.6593947923997185,
+     "f1_macro": 0.5891047116278053
+    },
+    "truncation": {
+     "accuracy": 0.5622800844475722,
+     "f1_macro": 0.4786810406695562
+    },
+    "emoji_injection": {
+     "accuracy": 0.6966924700914848,
+     "f1_macro": 0.6251221225348991
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.5558548271975958
+    },
+    "repetition_noise": {
+     "accuracy": 0.6847290640394089,
+     "f1_macro": 0.6096099767833314
+    },
+    "cut_50pct": {
+     "accuracy": 0.5404644616467277,
+     "f1_macro": 0.45546975906642895
+    },
+    "cut_front": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5711686103424496
+    },
+    "cut_midword": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.4977875285172878
+    }
+   },
+   "info": {
+    "C": 10,
+    "class_weight": null
+   },
+   "seconds": 72.9
+  },
+  "tfidf/mix/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6871657754010695,
+     "f1_macro": 0.6291179612044866
+    },
+    "truncation": {
+     "accuracy": 0.5748663101604278,
+     "f1_macro": 0.5289839231518644
+    }
+   },
+   "selection": 0.5790509421781755,
+   "test": {
+    "clean": {
+     "accuracy": 0.7023223082336383,
+     "f1_macro": 0.6525252143334637
+    },
+    "typos": {
+     "accuracy": 0.6790992258972555,
+     "f1_macro": 0.6196426948486231
+    },
+    "case_changes": {
+     "accuracy": 0.7023223082336383,
+     "f1_macro": 0.6525252143334637
+    },
+    "synonym_swap": {
+     "accuracy": 0.6488388458831809,
+     "f1_macro": 0.6002489727611556
+    },
+    "truncation": {
+     "accuracy": 0.5573539760731879,
+     "f1_macro": 0.5009095053202551
+    },
+    "emoji_injection": {
+     "accuracy": 0.697396199859254,
+     "f1_macro": 0.6479731140896111
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6340605207600282,
+     "f1_macro": 0.5725373016248358
+    },
+    "repetition_noise": {
+     "accuracy": 0.6748768472906403,
+     "f1_macro": 0.6176899620867797
+    },
+    "cut_50pct": {
+     "accuracy": 0.5263898662913441,
+     "f1_macro": 0.4762281963775249
+    },
+    "cut_front": {
+     "accuracy": 0.645320197044335,
+     "f1_macro": 0.5870408593997833
+    },
+    "cut_midword": {
+     "accuracy": 0.5840957072484166,
+     "f1_macro": 0.5178533963803905
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 95.4
+  },
+  "tfidf/mix/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.660427807486631,
+     "f1_macro": 0.5960424418730621
+    },
+    "truncation": {
+     "accuracy": 0.56951871657754,
+     "f1_macro": 0.5103752814435744
+    }
+   },
+   "selection": 0.5532088616583182,
+   "test": {
+    "clean": {
+     "accuracy": 0.697396199859254,
+     "f1_macro": 0.6464555499608253
+    },
+    "typos": {
+     "accuracy": 0.6819141449683321,
+     "f1_macro": 0.625032610707148
+    },
+    "case_changes": {
+     "accuracy": 0.697396199859254,
+     "f1_macro": 0.6464555499608253
+    },
+    "synonym_swap": {
+     "accuracy": 0.6530612244897959,
+     "f1_macro": 0.6032315567723043
+    },
+    "truncation": {
+     "accuracy": 0.5622800844475722,
+     "f1_macro": 0.5033700110470343
+    },
+    "emoji_injection": {
+     "accuracy": 0.697396199859254,
+     "f1_macro": 0.6462408107055779
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6361717100633357,
+     "f1_macro": 0.577666064243949
+    },
+    "repetition_noise": {
+     "accuracy": 0.6833216045038705,
+     "f1_macro": 0.6232434159319464
+    },
+    "cut_50pct": {
+     "accuracy": 0.5193525686136523,
+     "f1_macro": 0.4574035946611209
+    },
+    "cut_front": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5957731405663713
+    },
+    "cut_midword": {
+     "accuracy": 0.5763546798029556,
+     "f1_macro": 0.517037191374379
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 88.6
+  },
+  "tfidf/mix/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6737967914438503,
+     "f1_macro": 0.6113643117349363
+    },
+    "truncation": {
+     "accuracy": 0.553475935828877,
+     "f1_macro": 0.5042942342176494
+    }
+   },
+   "selection": 0.5578292729762928,
+   "test": {
+    "clean": {
+     "accuracy": 0.6995073891625616,
+     "f1_macro": 0.6499748495984522
+    },
+    "typos": {
+     "accuracy": 0.6798029556650246,
+     "f1_macro": 0.623816142662862
+    },
+    "case_changes": {
+     "accuracy": 0.6995073891625616,
+     "f1_macro": 0.6499748495984522
+    },
+    "synonym_swap": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6072268534013889
+    },
+    "truncation": {
+     "accuracy": 0.5531315974665728,
+     "f1_macro": 0.49773689346280736
+    },
+    "emoji_injection": {
+     "accuracy": 0.6945812807881774,
+     "f1_macro": 0.6467539392219465
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6382828993666432,
+     "f1_macro": 0.5883794017983457
+    },
+    "repetition_noise": {
+     "accuracy": 0.6896551724137931,
+     "f1_macro": 0.6380880060874947
+    },
+    "cut_50pct": {
+     "accuracy": 0.517945109078114,
+     "f1_macro": 0.46778708325385016
+    },
+    "cut_front": {
+     "accuracy": 0.64109781843772,
+     "f1_macro": 0.5925642556776886
+    },
+    "cut_midword": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.5271369999449782
+    }
+   },
+   "info": {
+    "C": 1,
+    "class_weight": "balanced"
+   },
+   "seconds": 97.5
+  },
+  "tfidf/mix/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6711229946524064,
+     "f1_macro": 0.612868243369775
+    },
+    "truncation": {
+     "accuracy": 0.5802139037433155,
+     "f1_macro": 0.5242402757106037
+    }
+   },
+   "selection": 0.5685542595401893,
+   "test": {
+    "clean": {
+     "accuracy": 0.6931738212526389,
+     "f1_macro": 0.6466347543696195
+    },
+    "typos": {
+     "accuracy": 0.6776917663617171,
+     "f1_macro": 0.6201701370758179
+    },
+    "case_changes": {
+     "accuracy": 0.6931738212526389,
+     "f1_macro": 0.6466347543696195
+    },
+    "synonym_swap": {
+     "accuracy": 0.6579873328641802,
+     "f1_macro": 0.6117487378656842
+    },
+    "truncation": {
+     "accuracy": 0.5594651653764954,
+     "f1_macro": 0.5011789739060559
+    },
+    "emoji_injection": {
+     "accuracy": 0.6903589021815623,
+     "f1_macro": 0.6413311833775377
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6319493314567206,
+     "f1_macro": 0.5708578851412441
+    },
+    "repetition_noise": {
+     "accuracy": 0.6875439831104856,
+     "f1_macro": 0.6331943649254139
+    },
+    "cut_50pct": {
+     "accuracy": 0.5355383532723434,
+     "f1_macro": 0.4793191668604659
+    },
+    "cut_front": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.580159620004452
+    },
+    "cut_midword": {
+     "accuracy": 0.5805770584095707,
+     "f1_macro": 0.5220935910182761
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 96.7
+  },
+  "tfidf/mix/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.679144385026738,
+     "f1_macro": 0.6164090932291937
+    },
+    "truncation": {
+     "accuracy": 0.56951871657754,
+     "f1_macro": 0.5185062739353828
+    }
+   },
+   "selection": 0.5674576835822882,
+   "test": {
+    "clean": {
+     "accuracy": 0.6945812807881774,
+     "f1_macro": 0.6474430982585704
+    },
+    "typos": {
+     "accuracy": 0.6762843068261788,
+     "f1_macro": 0.6235408239577502
+    },
+    "case_changes": {
+     "accuracy": 0.6945812807881774,
+     "f1_macro": 0.6474430982585704
+    },
+    "synonym_swap": {
+     "accuracy": 0.6565798733286418,
+     "f1_macro": 0.6048751027596777
+    },
+    "truncation": {
+     "accuracy": 0.5608726249120338,
+     "f1_macro": 0.49959124316169645
+    },
+    "emoji_injection": {
+     "accuracy": 0.6959887403237157,
+     "f1_macro": 0.6469478517107546
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6382828993666432,
+     "f1_macro": 0.5763918538788879
+    },
+    "repetition_noise": {
+     "accuracy": 0.6748768472906403,
+     "f1_macro": 0.6211386382383385
+    },
+    "cut_50pct": {
+     "accuracy": 0.52990851513019,
+     "f1_macro": 0.4695447097748803
+    },
+    "cut_front": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5965006081954073
+    },
+    "cut_midword": {
+     "accuracy": 0.5833919774806474,
+     "f1_macro": 0.5152683669695894
+    }
+   },
+   "info": {
+    "C": 10,
+    "class_weight": "balanced"
+   },
+   "seconds": 102.9
+  },
+  "tfidf/trunc/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6336898395721925,
+     "f1_macro": 0.5727563792008292
+    },
+    "truncation": {
+     "accuracy": 0.5213903743315508,
+     "f1_macro": 0.47495940858326274
+    }
+   },
+   "selection": 0.523857893892046,
+   "test": {
+    "clean": {
+     "accuracy": 0.6790992258972555,
+     "f1_macro": 0.6288122699411715
+    },
+    "typos": {
+     "accuracy": 0.6551724137931034,
+     "f1_macro": 0.5979531683628683
+    },
+    "case_changes": {
+     "accuracy": 0.6790992258972555,
+     "f1_macro": 0.6288122699411715
+    },
+    "synonym_swap": {
+     "accuracy": 0.6326530612244898,
+     "f1_macro": 0.5853289842759732
+    },
+    "truncation": {
+     "accuracy": 0.5362420830401126,
+     "f1_macro": 0.4800770630003192
+    },
+    "emoji_injection": {
+     "accuracy": 0.6790992258972555,
+     "f1_macro": 0.6274118929670052
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6080225193525686,
+     "f1_macro": 0.551052209990162
+    },
+    "repetition_noise": {
+     "accuracy": 0.6776917663617171,
+     "f1_macro": 0.6296071298191309
+    },
+    "cut_50pct": {
+     "accuracy": 0.5151301900070373,
+     "f1_macro": 0.4608475331760391
+    },
+    "cut_front": {
+     "accuracy": 0.6235045742434905,
+     "f1_macro": 0.5719715917608389
+    },
+    "cut_midword": {
+     "accuracy": 0.565798733286418,
+     "f1_macro": 0.5084177710273796
+    }
+   },
+   "info": {
+    "C": 1,
+    "class_weight": "balanced"
+   },
+   "seconds": 116.0
+  },
+  "tfidf/trunc/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6310160427807486,
+     "f1_macro": 0.5761103314324966
+    },
+    "truncation": {
+     "accuracy": 0.5294117647058824,
+     "f1_macro": 0.4844153978420279
+    }
+   },
+   "selection": 0.5302628646372622,
+   "test": {
+    "clean": {
+     "accuracy": 0.6685432793807178,
+     "f1_macro": 0.6241192889058914
+    },
+    "typos": {
+     "accuracy": 0.6537649542575651,
+     "f1_macro": 0.6039285721670468
+    },
+    "case_changes": {
+     "accuracy": 0.6685432793807178,
+     "f1_macro": 0.6241192889058914
+    },
+    "synonym_swap": {
+     "accuracy": 0.629838142153413,
+     "f1_macro": 0.5919633556904209
+    },
+    "truncation": {
+     "accuracy": 0.5432793807178043,
+     "f1_macro": 0.5020448738392933
+    },
+    "emoji_injection": {
+     "accuracy": 0.6699507389162561,
+     "f1_macro": 0.6265242315490739
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6052076002814919,
+     "f1_macro": 0.5588311943312734
+    },
+    "repetition_noise": {
+     "accuracy": 0.6636171710063336,
+     "f1_macro": 0.616660670290702
+    },
+    "cut_50pct": {
+     "accuracy": 0.5193525686136523,
+     "f1_macro": 0.476324255797687
+    },
+    "cut_front": {
+     "accuracy": 0.6213933849401829,
+     "f1_macro": 0.5765062371268109
+    },
+    "cut_midword": {
+     "accuracy": 0.573539760731879,
+     "f1_macro": 0.5307757822926265
+    }
+   },
+   "info": {
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "seconds": 119.7
+  },
+  "tfidf/trunc/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6497326203208557,
+     "f1_macro": 0.5811602360997793
+    },
+    "truncation": {
+     "accuracy": 0.5454545454545454,
+     "f1_macro": 0.49884438127191755
+    }
+   },
+   "selection": 0.5400023086858484,
+   "test": {
+    "clean": {
+     "accuracy": 0.6727656579873329,
+     "f1_macro": 0.6162877268523442
+    },
+    "typos": {
+     "accuracy": 0.6509500351864884,
+     "f1_macro": 0.5853378015783987
+    },
+    "case_changes": {
+     "accuracy": 0.6727656579873329,
+     "f1_macro": 0.6162877268523442
+    },
+    "synonym_swap": {
+     "accuracy": 0.625615763546798,
+     "f1_macro": 0.5691367092660641
+    },
+    "truncation": {
+     "accuracy": 0.5376495425756509,
+     "f1_macro": 0.48038255184910017
+    },
+    "emoji_injection": {
+     "accuracy": 0.6713581984517946,
+     "f1_macro": 0.6139256748829013
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6009852216748769,
+     "f1_macro": 0.538203803825122
+    },
+    "repetition_noise": {
+     "accuracy": 0.6586910626319493,
+     "f1_macro": 0.5950022386736634
+    },
+    "cut_50pct": {
+     "accuracy": 0.5249824067558058,
+     "f1_macro": 0.4696214500722031
+    },
+    "cut_front": {
+     "accuracy": 0.6305418719211823,
+     "f1_macro": 0.5737410970496534
+    },
+    "cut_midword": {
+     "accuracy": 0.5524278676988037,
+     "f1_macro": 0.4934866450005063
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 120.3
+  },
+  "tfidf/trunc/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6657754010695187,
+     "f1_macro": 0.5964324606726983
+    },
+    "truncation": {
+     "accuracy": 0.5374331550802139,
+     "f1_macro": 0.49293116875848975
+    }
+   },
+   "selection": 0.5446818147155941,
+   "test": {
+    "clean": {
+     "accuracy": 0.6685432793807178,
+     "f1_macro": 0.6170680892522131
+    },
+    "typos": {
+     "accuracy": 0.657283603096411,
+     "f1_macro": 0.6019494370127358
+    },
+    "case_changes": {
+     "accuracy": 0.6685432793807178,
+     "f1_macro": 0.6170680892522131
+    },
+    "synonym_swap": {
+     "accuracy": 0.6157635467980296,
+     "f1_macro": 0.5582044562050488
+    },
+    "truncation": {
+     "accuracy": 0.541871921182266,
+     "f1_macro": 0.4891085926669828
+    },
+    "emoji_injection": {
+     "accuracy": 0.6713581984517946,
+     "f1_macro": 0.6205758825234369
+    },
+    "keyboard_noise": {
+     "accuracy": 0.5946516537649542,
+     "f1_macro": 0.5312022107167362
+    },
+    "repetition_noise": {
+     "accuracy": 0.6650246305418719,
+     "f1_macro": 0.6118798491275591
+    },
+    "cut_50pct": {
+     "accuracy": 0.505981703026038,
+     "f1_macro": 0.45516066223491963
+    },
+    "cut_front": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.5768589845530588
+    },
+    "cut_midword": {
+     "accuracy": 0.5665024630541872,
+     "f1_macro": 0.5128485811804946
+    }
+   },
+   "info": {
+    "C": 10,
+    "class_weight": "balanced"
+   },
+   "seconds": 101.9
+  },
+  "tfidf/trunc/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6443850267379679,
+     "f1_macro": 0.593091237191407
+    },
+    "truncation": {
+     "accuracy": 0.5401069518716578,
+     "f1_macro": 0.4954062902592206
+    }
+   },
+   "selection": 0.5442487637253138,
+   "test": {
+    "clean": {
+     "accuracy": 0.6678395496129487,
+     "f1_macro": 0.6214340051350772
+    },
+    "typos": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5985448970888642
+    },
+    "case_changes": {
+     "accuracy": 0.6678395496129487,
+     "f1_macro": 0.6214340051350772
+    },
+    "synonym_swap": {
+     "accuracy": 0.6291344123856439,
+     "f1_macro": 0.5899287855557582
+    },
+    "truncation": {
+     "accuracy": 0.5404644616467277,
+     "f1_macro": 0.49948036575799526
+    },
+    "emoji_injection": {
+     "accuracy": 0.669247009148487,
+     "f1_macro": 0.6235018471966063
+    },
+    "keyboard_noise": {
+     "accuracy": 0.609429978888107,
+     "f1_macro": 0.5600875732501642
+    },
+    "repetition_noise": {
+     "accuracy": 0.6664320900774102,
+     "f1_macro": 0.6181931760417165
+    },
+    "cut_50pct": {
+     "accuracy": 0.5095003518648838,
+     "f1_macro": 0.47009246144966366
+    },
+    "cut_front": {
+     "accuracy": 0.6220971147079521,
+     "f1_macro": 0.5776766273168865
+    },
+    "cut_midword": {
+     "accuracy": 0.5629838142153413,
+     "f1_macro": 0.518689918941097
+    }
+   },
+   "info": {
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "seconds": 118.5
+  },
+  "tfidf/trunc_mix/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6737967914438503,
+     "f1_macro": 0.6104646876737231
+    },
+    "truncation": {
+     "accuracy": 0.5481283422459893,
+     "f1_macro": 0.4944823440836436
+    }
+   },
+   "selection": 0.5524735158786833,
+   "test": {
+    "clean": {
+     "accuracy": 0.6875439831104856,
+     "f1_macro": 0.6442560716373649
+    },
+    "typos": {
+     "accuracy": 0.6776917663617171,
+     "f1_macro": 0.6190036725090989
+    },
+    "case_changes": {
+     "accuracy": 0.6875439831104856,
+     "f1_macro": 0.6442560716373649
+    },
+    "synonym_swap": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.6015999266445782
+    },
+    "truncation": {
+     "accuracy": 0.5545390570021111,
+     "f1_macro": 0.49778819086666337
+    },
+    "emoji_injection": {
+     "accuracy": 0.6910626319493315,
+     "f1_macro": 0.6475950398343051
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6340605207600282,
+     "f1_macro": 0.5729332019384059
+    },
+    "repetition_noise": {
+     "accuracy": 0.681210415200563,
+     "f1_macro": 0.632863473359671
+    },
+    "cut_50pct": {
+     "accuracy": 0.5306122448979592,
+     "f1_macro": 0.47672006867445904
+    },
+    "cut_front": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.5831012884184559
+    },
+    "cut_midword": {
+     "accuracy": 0.5791695988740324,
+     "f1_macro": 0.5232130212207161
+    }
+   },
+   "info": {
+    "C": 1,
+    "class_weight": "balanced"
+   },
+   "seconds": 129.4
+  },
+  "tfidf/trunc_mix/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6550802139037433,
+     "f1_macro": 0.598032269962935
+    },
+    "truncation": {
+     "accuracy": 0.5481283422459893,
+     "f1_macro": 0.49979235261659305
+    }
+   },
+   "selection": 0.548912311289764,
+   "test": {
+    "clean": {
+     "accuracy": 0.6776917663617171,
+     "f1_macro": 0.63659252895773
+    },
+    "typos": {
+     "accuracy": 0.6664320900774102,
+     "f1_macro": 0.6202272773908498
+    },
+    "case_changes": {
+     "accuracy": 0.6776917663617171,
+     "f1_macro": 0.63659252895773
+    },
+    "synonym_swap": {
+     "accuracy": 0.6446164672765659,
+     "f1_macro": 0.6057324872078852
+    },
+    "truncation": {
+     "accuracy": 0.5432793807178043,
+     "f1_macro": 0.4977068811973454
+    },
+    "emoji_injection": {
+     "accuracy": 0.6798029556650246,
+     "f1_macro": 0.6382040775460904
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6340605207600282,
+     "f1_macro": 0.58336925274733
+    },
+    "repetition_noise": {
+     "accuracy": 0.6776917663617171,
+     "f1_macro": 0.629332885529997
+    },
+    "cut_50pct": {
+     "accuracy": 0.5123152709359606,
+     "f1_macro": 0.4674146017181624
+    },
+    "cut_front": {
+     "accuracy": 0.6319493314567206,
+     "f1_macro": 0.5861474814096261
+    },
+    "cut_midword": {
+     "accuracy": 0.577762139338494,
+     "f1_macro": 0.5292849540264346
+    }
+   },
+   "info": {
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "seconds": 131.9
+  },
+  "tfidf/trunc_mix/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.679144385026738,
+     "f1_macro": 0.6145572722873305
+    },
+    "truncation": {
+     "accuracy": 0.5588235294117647,
+     "f1_macro": 0.510795945671481
+    }
+   },
+   "selection": 0.5626766089794057,
+   "test": {
+    "clean": {
+     "accuracy": 0.6924700914848698,
+     "f1_macro": 0.6436364324776584
+    },
+    "typos": {
+     "accuracy": 0.6727656579873329,
+     "f1_macro": 0.6134031612106384
+    },
+    "case_changes": {
+     "accuracy": 0.6924700914848698,
+     "f1_macro": 0.6436364324776584
+    },
+    "synonym_swap": {
+     "accuracy": 0.6389866291344124,
+     "f1_macro": 0.5858742641018062
+    },
+    "truncation": {
+     "accuracy": 0.5489092188599578,
+     "f1_macro": 0.4959410601268892
+    },
+    "emoji_injection": {
+     "accuracy": 0.6910626319493315,
+     "f1_macro": 0.6407498409417971
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6305418719211823,
+     "f1_macro": 0.5632503881494051
+    },
+    "repetition_noise": {
+     "accuracy": 0.685432793807178,
+     "f1_macro": 0.6304445468703823
+    },
+    "cut_50pct": {
+     "accuracy": 0.5263898662913441,
+     "f1_macro": 0.46955731946527457
+    },
+    "cut_front": {
+     "accuracy": 0.6446164672765659,
+     "f1_macro": 0.5902490943187345
+    },
+    "cut_midword": {
+     "accuracy": 0.5721323011963406,
+     "f1_macro": 0.5173914810434672
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 124.1
+  },
+  "tfidf/trunc_mix/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6524064171122995,
+     "f1_macro": 0.5917410126105779
+    },
+    "truncation": {
+     "accuracy": 0.5614973262032086,
+     "f1_macro": 0.5132089045738926
+    }
+   },
+   "selection": 0.5524749585922353,
+   "test": {
+    "clean": {
+     "accuracy": 0.681210415200563,
+     "f1_macro": 0.6399679152148665
+    },
+    "typos": {
+     "accuracy": 0.6699507389162561,
+     "f1_macro": 0.6167575591880587
+    },
+    "case_changes": {
+     "accuracy": 0.681210415200563,
+     "f1_macro": 0.6399679152148665
+    },
+    "synonym_swap": {
+     "accuracy": 0.6467276565798733,
+     "f1_macro": 0.6109851454972568
+    },
+    "truncation": {
+     "accuracy": 0.5517241379310345,
+     "f1_macro": 0.5123582132523884
+    },
+    "emoji_injection": {
+     "accuracy": 0.6805066854327938,
+     "f1_macro": 0.6395007540861719
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6263194933145672,
+     "f1_macro": 0.5744595473469047
+    },
+    "repetition_noise": {
+     "accuracy": 0.673469387755102,
+     "f1_macro": 0.6278388714212316
+    },
+    "cut_50pct": {
+     "accuracy": 0.5158339197748065,
+     "f1_macro": 0.47767437864139123
+    },
+    "cut_front": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.5917363733313994
+    },
+    "cut_midword": {
+     "accuracy": 0.5679099225897255,
+     "f1_macro": 0.5242516635738267
+    }
+   },
+   "info": {
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "seconds": 103.8
+  },
+  "tfidf/trunc_mix/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.6684491978609626,
+     "f1_macro": 0.6035787662212232
+    },
+    "truncation": {
+     "accuracy": 0.5614973262032086,
+     "f1_macro": 0.5152063274594763
+    }
+   },
+   "selection": 0.5593925468403498,
+   "test": {
+    "clean": {
+     "accuracy": 0.6882477128782547,
+     "f1_macro": 0.6421688615029928
+    },
+    "typos": {
+     "accuracy": 0.6713581984517946,
+     "f1_macro": 0.6106225493690902
+    },
+    "case_changes": {
+     "accuracy": 0.6882477128782547,
+     "f1_macro": 0.6421688615029928
+    },
+    "synonym_swap": {
+     "accuracy": 0.6439127375087966,
+     "f1_macro": 0.5998942169848671
+    },
+    "truncation": {
+     "accuracy": 0.5482054890921886,
+     "f1_macro": 0.498838937862227
+    },
+    "emoji_injection": {
+     "accuracy": 0.6861365235749473,
+     "f1_macro": 0.6374478736586484
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6425052779732583,
+     "f1_macro": 0.5954664341814054
+    },
+    "repetition_noise": {
+     "accuracy": 0.6833216045038705,
+     "f1_macro": 0.6284559821609044
+    },
+    "cut_50pct": {
+     "accuracy": 0.5193525686136523,
+     "f1_macro": 0.46934882644242304
+    },
+    "cut_front": {
+     "accuracy": 0.6340605207600282,
+     "f1_macro": 0.5819581907657405
+    },
+    "cut_midword": {
+     "accuracy": 0.5742434904996482,
+     "f1_macro": 0.5194794528063746
+    }
+   },
+   "info": {
+    "C": 1,
+    "class_weight": "balanced"
+   },
+   "seconds": 111.3
+  },
+  "tfidf/trunc_only/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.5962566844919787,
+     "f1_macro": 0.5400430623692107
+    },
+    "truncation": {
+     "accuracy": 0.5240641711229946,
+     "f1_macro": 0.469101882180508
+    }
+   },
+   "selection": 0.469101882180508,
+   "test": {
+    "clean": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "typos": {
+     "accuracy": 0.6396903589021815,
+     "f1_macro": 0.592606863469992
+    },
+    "case_changes": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "synonym_swap": {
+     "accuracy": 0.6052076002814919,
+     "f1_macro": 0.553902605277997
+    },
+    "truncation": {
+     "accuracy": 0.5390570021111893,
+     "f1_macro": 0.49146147635124376
+    },
+    "emoji_injection": {
+     "accuracy": 0.6502463054187192,
+     "f1_macro": 0.605532088988043
+    },
+    "keyboard_noise": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.5335584299487008
+    },
+    "repetition_noise": {
+     "accuracy": 0.6488388458831809,
+     "f1_macro": 0.5998995138331084
+    },
+    "cut_50pct": {
+     "accuracy": 0.5116115411681914,
+     "f1_macro": 0.46887486111518745
+    },
+    "cut_front": {
+     "accuracy": 0.6129486277269528,
+     "f1_macro": 0.5621088611210461
+    },
+    "cut_midword": {
+     "accuracy": 0.5594651653764954,
+     "f1_macro": 0.5111874707970085
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 73.3
+  },
+  "tfidf/trunc_only/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.5962566844919787,
+     "f1_macro": 0.5400430623692107
+    },
+    "truncation": {
+     "accuracy": 0.5240641711229946,
+     "f1_macro": 0.469101882180508
+    }
+   },
+   "selection": 0.469101882180508,
+   "test": {
+    "clean": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "typos": {
+     "accuracy": 0.6396903589021815,
+     "f1_macro": 0.592606863469992
+    },
+    "case_changes": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "synonym_swap": {
+     "accuracy": 0.6052076002814919,
+     "f1_macro": 0.553902605277997
+    },
+    "truncation": {
+     "accuracy": 0.5390570021111893,
+     "f1_macro": 0.49146147635124376
+    },
+    "emoji_injection": {
+     "accuracy": 0.6502463054187192,
+     "f1_macro": 0.605532088988043
+    },
+    "keyboard_noise": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.5335584299487008
+    },
+    "repetition_noise": {
+     "accuracy": 0.6488388458831809,
+     "f1_macro": 0.5998995138331084
+    },
+    "cut_50pct": {
+     "accuracy": 0.5116115411681914,
+     "f1_macro": 0.46887486111518745
+    },
+    "cut_front": {
+     "accuracy": 0.6129486277269528,
+     "f1_macro": 0.5621088611210461
+    },
+    "cut_midword": {
+     "accuracy": 0.5594651653764954,
+     "f1_macro": 0.5111874707970085
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 73.5
+  },
+  "tfidf/trunc_only/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.5962566844919787,
+     "f1_macro": 0.5400430623692107
+    },
+    "truncation": {
+     "accuracy": 0.5240641711229946,
+     "f1_macro": 0.469101882180508
+    }
+   },
+   "selection": 0.469101882180508,
+   "test": {
+    "clean": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "typos": {
+     "accuracy": 0.6396903589021815,
+     "f1_macro": 0.592606863469992
+    },
+    "case_changes": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "synonym_swap": {
+     "accuracy": 0.6052076002814919,
+     "f1_macro": 0.553902605277997
+    },
+    "truncation": {
+     "accuracy": 0.5390570021111893,
+     "f1_macro": 0.49146147635124376
+    },
+    "emoji_injection": {
+     "accuracy": 0.6502463054187192,
+     "f1_macro": 0.605532088988043
+    },
+    "keyboard_noise": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.5335584299487008
+    },
+    "repetition_noise": {
+     "accuracy": 0.6488388458831809,
+     "f1_macro": 0.5998995138331084
+    },
+    "cut_50pct": {
+     "accuracy": 0.5116115411681914,
+     "f1_macro": 0.46887486111518745
+    },
+    "cut_front": {
+     "accuracy": 0.6129486277269528,
+     "f1_macro": 0.5621088611210461
+    },
+    "cut_midword": {
+     "accuracy": 0.5594651653764954,
+     "f1_macro": 0.5111874707970085
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 73.2
+  },
+  "tfidf/trunc_only/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.5962566844919787,
+     "f1_macro": 0.5400430623692107
+    },
+    "truncation": {
+     "accuracy": 0.5240641711229946,
+     "f1_macro": 0.469101882180508
+    }
+   },
+   "selection": 0.469101882180508,
+   "test": {
+    "clean": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "typos": {
+     "accuracy": 0.6396903589021815,
+     "f1_macro": 0.592606863469992
+    },
+    "case_changes": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "synonym_swap": {
+     "accuracy": 0.6052076002814919,
+     "f1_macro": 0.553902605277997
+    },
+    "truncation": {
+     "accuracy": 0.5390570021111893,
+     "f1_macro": 0.49146147635124376
+    },
+    "emoji_injection": {
+     "accuracy": 0.6502463054187192,
+     "f1_macro": 0.605532088988043
+    },
+    "keyboard_noise": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.5335584299487008
+    },
+    "repetition_noise": {
+     "accuracy": 0.6488388458831809,
+     "f1_macro": 0.5998995138331084
+    },
+    "cut_50pct": {
+     "accuracy": 0.5116115411681914,
+     "f1_macro": 0.46887486111518745
+    },
+    "cut_front": {
+     "accuracy": 0.6129486277269528,
+     "f1_macro": 0.5621088611210461
+    },
+    "cut_midword": {
+     "accuracy": 0.5594651653764954,
+     "f1_macro": 0.5111874707970085
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 72.8
+  },
+  "tfidf/trunc_only/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.5962566844919787,
+     "f1_macro": 0.5400430623692107
+    },
+    "truncation": {
+     "accuracy": 0.5240641711229946,
+     "f1_macro": 0.469101882180508
+    }
+   },
+   "selection": 0.469101882180508,
+   "test": {
+    "clean": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "typos": {
+     "accuracy": 0.6396903589021815,
+     "f1_macro": 0.592606863469992
+    },
+    "case_changes": {
+     "accuracy": 0.6516537649542575,
+     "f1_macro": 0.6066644735846632
+    },
+    "synonym_swap": {
+     "accuracy": 0.6052076002814919,
+     "f1_macro": 0.553902605277997
+    },
+    "truncation": {
+     "accuracy": 0.5390570021111893,
+     "f1_macro": 0.49146147635124376
+    },
+    "emoji_injection": {
+     "accuracy": 0.6502463054187192,
+     "f1_macro": 0.605532088988043
+    },
+    "keyboard_noise": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.5335584299487008
+    },
+    "repetition_noise": {
+     "accuracy": 0.6488388458831809,
+     "f1_macro": 0.5998995138331084
+    },
+    "cut_50pct": {
+     "accuracy": 0.5116115411681914,
+     "f1_macro": 0.46887486111518745
+    },
+    "cut_front": {
+     "accuracy": 0.6129486277269528,
+     "f1_macro": 0.5621088611210461
+    },
+    "cut_midword": {
+     "accuracy": 0.5594651653764954,
+     "f1_macro": 0.5111874707970085
+    }
+   },
+   "info": {
+    "C": 3,
+    "class_weight": "balanced"
+   },
+   "seconds": 72.6
+  },
+  "lora/clean/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7967914438502673,
+     "f1_macro": 0.7484009905253413
+    },
+    "truncation": {
+     "accuracy": 0.5775401069518716,
+     "f1_macro": 0.5395673976482536
+    }
+   },
+   "selection": 0.7484009905253413,
+   "test": {
+    "clean": {
+     "accuracy": 0.8071780436312456,
+     "f1_macro": 0.7704633637038686
+    },
+    "typos": {
+     "accuracy": 0.7339901477832512,
+     "f1_macro": 0.6903360355087051
+    },
+    "case_changes": {
+     "accuracy": 0.8071780436312456,
+     "f1_macro": 0.7704633637038686
+    },
+    "synonym_swap": {
+     "accuracy": 0.7600281491907108,
+     "f1_macro": 0.7137084873851083
+    },
+    "truncation": {
+     "accuracy": 0.6291344123856439,
+     "f1_macro": 0.5881720657139293
+    },
+    "emoji_injection": {
+     "accuracy": 0.7790288529204785,
+     "f1_macro": 0.7312912398955004
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.5894558022696121
+    },
+    "repetition_noise": {
+     "accuracy": 0.7403237156931738,
+     "f1_macro": 0.6856133013848245
+    },
+    "cut_50pct": {
+     "accuracy": 0.5566502463054187,
+     "f1_macro": 0.5231947721237351
+    },
+    "cut_front": {
+     "accuracy": 0.7241379310344828,
+     "f1_macro": 0.6713723791695324
+    },
+    "cut_midword": {
+     "accuracy": 0.6347642505277973,
+     "f1_macro": 0.5904384446751572
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 32.3
+  },
+  "lora/clean/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7967914438502673,
+     "f1_macro": 0.7543545616897441
+    },
+    "truncation": {
+     "accuracy": 0.5775401069518716,
+     "f1_macro": 0.5292154033736101
+    }
+   },
+   "selection": 0.7543545616897441,
+   "test": {
+    "clean": {
+     "accuracy": 0.7945109078114004,
+     "f1_macro": 0.7527300015388871
+    },
+    "typos": {
+     "accuracy": 0.7403237156931738,
+     "f1_macro": 0.6930569527184847
+    },
+    "case_changes": {
+     "accuracy": 0.7945109078114004,
+     "f1_macro": 0.7527300015388871
+    },
+    "synonym_swap": {
+     "accuracy": 0.7656579873328642,
+     "f1_macro": 0.7228862890250669
+    },
+    "truncation": {
+     "accuracy": 0.6228008444757214,
+     "f1_macro": 0.5786358614973954
+    },
+    "emoji_injection": {
+     "accuracy": 0.7733990147783252,
+     "f1_macro": 0.7246453445857605
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6551724137931034,
+     "f1_macro": 0.5807450546760281
+    },
+    "repetition_noise": {
+     "accuracy": 0.7396199859254047,
+     "f1_macro": 0.6782951927883831
+    },
+    "cut_50pct": {
+     "accuracy": 0.5566502463054187,
+     "f1_macro": 0.511663216924017
+    },
+    "cut_front": {
+     "accuracy": 0.7339901477832512,
+     "f1_macro": 0.6884990012835286
+    },
+    "cut_midword": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.5957382031166878
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 7,
+    "trainable_params": 888580
+   },
+   "seconds": 49.2
+  },
+  "lora/clean/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7887700534759359,
+     "f1_macro": 0.7293335645661774
+    },
+    "truncation": {
+     "accuracy": 0.5935828877005348,
+     "f1_macro": 0.5478928246820616
+    }
+   },
+   "selection": 0.7293335645661774,
+   "test": {
+    "clean": {
+     "accuracy": 0.8099929627023223,
+     "f1_macro": 0.7675952864617333
+    },
+    "typos": {
+     "accuracy": 0.7445460942997889,
+     "f1_macro": 0.6915284645706119
+    },
+    "case_changes": {
+     "accuracy": 0.8099929627023223,
+     "f1_macro": 0.7675952864617333
+    },
+    "synonym_swap": {
+     "accuracy": 0.7670654468684025,
+     "f1_macro": 0.7194183063188436
+    },
+    "truncation": {
+     "accuracy": 0.6432090077410274,
+     "f1_macro": 0.6037128365351212
+    },
+    "emoji_injection": {
+     "accuracy": 0.7748064743138635,
+     "f1_macro": 0.6872142332502136
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6495425756509501,
+     "f1_macro": 0.5712332954612234
+    },
+    "repetition_noise": {
+     "accuracy": 0.7424349049964813,
+     "f1_macro": 0.6652591562467575
+    },
+    "cut_50pct": {
+     "accuracy": 0.5770584095707249,
+     "f1_macro": 0.53057227041328
+    },
+    "cut_front": {
+     "accuracy": 0.7417311752287121,
+     "f1_macro": 0.6843431908344166
+    },
+    "cut_midword": {
+     "accuracy": 0.6537649542575651,
+     "f1_macro": 0.6048722245647773
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 4,
+    "trainable_params": 888580
+   },
+   "seconds": 38.8
+  },
+  "lora/clean/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7887700534759359,
+     "f1_macro": 0.7501000813206967
+    },
+    "truncation": {
+     "accuracy": 0.5508021390374331,
+     "f1_macro": 0.5127109440267335
+    }
+   },
+   "selection": 0.7501000813206967,
+   "test": {
+    "clean": {
+     "accuracy": 0.8099929627023223,
+     "f1_macro": 0.7738235973469066
+    },
+    "typos": {
+     "accuracy": 0.7459535538353272,
+     "f1_macro": 0.6968258848077475
+    },
+    "case_changes": {
+     "accuracy": 0.8099929627023223,
+     "f1_macro": 0.7738235973469066
+    },
+    "synonym_swap": {
+     "accuracy": 0.764954257565095,
+     "f1_macro": 0.721661347892058
+    },
+    "truncation": {
+     "accuracy": 0.6066150598170302,
+     "f1_macro": 0.5674354083838439
+    },
+    "emoji_injection": {
+     "accuracy": 0.7656579873328642,
+     "f1_macro": 0.7063389536354623
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6509500351864884,
+     "f1_macro": 0.598601668988251
+    },
+    "repetition_noise": {
+     "accuracy": 0.7318789584799437,
+     "f1_macro": 0.6702916868956711
+    },
+    "cut_50pct": {
+     "accuracy": 0.5355383532723434,
+     "f1_macro": 0.49963766589397074
+    },
+    "cut_front": {
+     "accuracy": 0.7311752287121746,
+     "f1_macro": 0.6819732860426304
+    },
+    "cut_midword": {
+     "accuracy": 0.6220971147079521,
+     "f1_macro": 0.5795464252738979
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 6,
+    "trainable_params": 888580
+   },
+   "seconds": 45.1
+  },
+  "lora/clean/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.8048128342245989,
+     "f1_macro": 0.7479801444574027
+    },
+    "truncation": {
+     "accuracy": 0.5641711229946524,
+     "f1_macro": 0.5206648956648956
+    }
+   },
+   "selection": 0.7479801444574027,
+   "test": {
+    "clean": {
+     "accuracy": 0.8022519352568613,
+     "f1_macro": 0.7658767737715135
+    },
+    "typos": {
+     "accuracy": 0.7487684729064039,
+     "f1_macro": 0.6964729815031405
+    },
+    "case_changes": {
+     "accuracy": 0.8022519352568613,
+     "f1_macro": 0.7658767737715135
+    },
+    "synonym_swap": {
+     "accuracy": 0.7565095003518649,
+     "f1_macro": 0.7120125532309121
+    },
+    "truncation": {
+     "accuracy": 0.6192821956368755,
+     "f1_macro": 0.568902435245179
+    },
+    "emoji_injection": {
+     "accuracy": 0.7923997185080929,
+     "f1_macro": 0.7398628704514638
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6537649542575651,
+     "f1_macro": 0.5864830078699247
+    },
+    "repetition_noise": {
+     "accuracy": 0.7424349049964813,
+     "f1_macro": 0.6719813195582784
+    },
+    "cut_50pct": {
+     "accuracy": 0.5531315974665728,
+     "f1_macro": 0.5033092255590511
+    },
+    "cut_front": {
+     "accuracy": 0.7368050668543279,
+     "f1_macro": 0.6846445351786778
+    },
+    "cut_midword": {
+     "accuracy": 0.6382828993666432,
+     "f1_macro": 0.5889555162726975
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 3,
+    "trainable_params": 888580
+   },
+   "seconds": 35.8
+  },
+  "lora/mix/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.767379679144385,
+     "f1_macro": 0.7225404701507643
+    },
+    "truncation": {
+     "accuracy": 0.606951871657754,
+     "f1_macro": 0.555841686384871
+    }
+   },
+   "selection": 0.6391910782678176,
+   "test": {
+    "clean": {
+     "accuracy": 0.7867698803659395,
+     "f1_macro": 0.7544376108588082
+    },
+    "typos": {
+     "accuracy": 0.7339901477832512,
+     "f1_macro": 0.6913344407751933
+    },
+    "case_changes": {
+     "accuracy": 0.7867698803659395,
+     "f1_macro": 0.7544376108588082
+    },
+    "synonym_swap": {
+     "accuracy": 0.7487684729064039,
+     "f1_macro": 0.7076711220158463
+    },
+    "truncation": {
+     "accuracy": 0.6087262491203378,
+     "f1_macro": 0.5773766178475176
+    },
+    "emoji_injection": {
+     "accuracy": 0.772695285010556,
+     "f1_macro": 0.7250922586949586
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6544686840253343,
+     "f1_macro": 0.6060845359775746
+    },
+    "repetition_noise": {
+     "accuracy": 0.7445460942997889,
+     "f1_macro": 0.6961356810762793
+    },
+    "cut_50pct": {
+     "accuracy": 0.565798733286418,
+     "f1_macro": 0.5328627947085179
+    },
+    "cut_front": {
+     "accuracy": 0.7213230119634061,
+     "f1_macro": 0.680346151931077
+    },
+    "cut_midword": {
+     "accuracy": 0.6467276565798733,
+     "f1_macro": 0.6155533804561613
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 6,
+    "trainable_params": 888580
+   },
+   "seconds": 75.5
+  },
+  "lora/mix/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7754010695187166,
+     "f1_macro": 0.7155741869918699
+    },
+    "truncation": {
+     "accuracy": 0.6203208556149733,
+     "f1_macro": 0.5654773381144453
+    }
+   },
+   "selection": 0.6405257625531576,
+   "test": {
+    "clean": {
+     "accuracy": 0.7923997185080929,
+     "f1_macro": 0.7484032991799583
+    },
+    "typos": {
+     "accuracy": 0.7396199859254047,
+     "f1_macro": 0.6986709172214588
+    },
+    "case_changes": {
+     "accuracy": 0.7923997185080929,
+     "f1_macro": 0.7484032991799583
+    },
+    "synonym_swap": {
+     "accuracy": 0.757213230119634,
+     "f1_macro": 0.7133940343467327
+    },
+    "truncation": {
+     "accuracy": 0.6249120337790288,
+     "f1_macro": 0.5818133770201961
+    },
+    "emoji_injection": {
+     "accuracy": 0.7832512315270936,
+     "f1_macro": 0.7312747189253958
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6671358198451794,
+     "f1_macro": 0.6263259541860837
+    },
+    "repetition_noise": {
+     "accuracy": 0.7536945812807881,
+     "f1_macro": 0.6970510300880758
+    },
+    "cut_50pct": {
+     "accuracy": 0.577762139338494,
+     "f1_macro": 0.535324371167478
+    },
+    "cut_front": {
+     "accuracy": 0.7297677691766362,
+     "f1_macro": 0.6829022776646768
+    },
+    "cut_midword": {
+     "accuracy": 0.6354679802955665,
+     "f1_macro": 0.5893507584419206
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 49.7
+  },
+  "lora/mix/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7967914438502673,
+     "f1_macro": 0.7417030930470347
+    },
+    "truncation": {
+     "accuracy": 0.6042780748663101,
+     "f1_macro": 0.5567051782665787
+    }
+   },
+   "selection": 0.6492041356568068,
+   "test": {
+    "clean": {
+     "accuracy": 0.7980295566502463,
+     "f1_macro": 0.7592388907048955
+    },
+    "typos": {
+     "accuracy": 0.7389162561576355,
+     "f1_macro": 0.6933486052401778
+    },
+    "case_changes": {
+     "accuracy": 0.7980295566502463,
+     "f1_macro": 0.7592388907048955
+    },
+    "synonym_swap": {
+     "accuracy": 0.7621393384940183,
+     "f1_macro": 0.7233394048122163
+    },
+    "truncation": {
+     "accuracy": 0.6199859254046446,
+     "f1_macro": 0.5850533996747671
+    },
+    "emoji_injection": {
+     "accuracy": 0.7839549612948628,
+     "f1_macro": 0.7392325966081231
+    },
+    "keyboard_noise": {
+     "accuracy": 0.669247009148487,
+     "f1_macro": 0.6142592352031406
+    },
+    "repetition_noise": {
+     "accuracy": 0.7515833919774807,
+     "f1_macro": 0.7007879272407422
+    },
+    "cut_50pct": {
+     "accuracy": 0.5475017593244195,
+     "f1_macro": 0.5087998004225697
+    },
+    "cut_front": {
+     "accuracy": 0.729064039408867,
+     "f1_macro": 0.6814452003570395
+    },
+    "cut_midword": {
+     "accuracy": 0.6418015482054891,
+     "f1_macro": 0.6027932917071945
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 3,
+    "trainable_params": 888580
+   },
+   "seconds": 62.8
+  },
+  "lora/mix/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7914438502673797,
+     "f1_macro": 0.7517715693273523
+    },
+    "truncation": {
+     "accuracy": 0.5989304812834224,
+     "f1_macro": 0.5772192872033526
+    }
+   },
+   "selection": 0.6644954282653525,
+   "test": {
+    "clean": {
+     "accuracy": 0.7874736101337086,
+     "f1_macro": 0.7484754103381906
+    },
+    "typos": {
+     "accuracy": 0.7389162561576355,
+     "f1_macro": 0.6950188424484675
+    },
+    "case_changes": {
+     "accuracy": 0.7874736101337086,
+     "f1_macro": 0.7484754103381906
+    },
+    "synonym_swap": {
+     "accuracy": 0.7635467980295566,
+     "f1_macro": 0.7234366805005524
+    },
+    "truncation": {
+     "accuracy": 0.6122448979591837,
+     "f1_macro": 0.5750489745139984
+    },
+    "emoji_injection": {
+     "accuracy": 0.7712878254750176,
+     "f1_macro": 0.7218625644086927
+    },
+    "keyboard_noise": {
+     "accuracy": 0.673469387755102,
+     "f1_macro": 0.6333277554272446
+    },
+    "repetition_noise": {
+     "accuracy": 0.7445460942997889,
+     "f1_macro": 0.6955487041128989
+    },
+    "cut_50pct": {
+     "accuracy": 0.5587614356087263,
+     "f1_macro": 0.5210354674387192
+    },
+    "cut_front": {
+     "accuracy": 0.7283603096410978,
+     "f1_macro": 0.6869537087326352
+    },
+    "cut_midword": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.5966108119691662
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 9,
+    "trainable_params": 888580
+   },
+   "seconds": 78.5
+  },
+  "lora/mix/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7727272727272727,
+     "f1_macro": 0.734470160722029
+    },
+    "truncation": {
+     "accuracy": 0.5882352941176471,
+     "f1_macro": 0.5563309116171333
+    }
+   },
+   "selection": 0.6454005361695812,
+   "test": {
+    "clean": {
+     "accuracy": 0.800844475721323,
+     "f1_macro": 0.7652617060209158
+    },
+    "typos": {
+     "accuracy": 0.7403237156931738,
+     "f1_macro": 0.6979556319441422
+    },
+    "case_changes": {
+     "accuracy": 0.800844475721323,
+     "f1_macro": 0.7652617060209158
+    },
+    "synonym_swap": {
+     "accuracy": 0.7748064743138635,
+     "f1_macro": 0.7384276110964824
+    },
+    "truncation": {
+     "accuracy": 0.6291344123856439,
+     "f1_macro": 0.5941916075394438
+    },
+    "emoji_injection": {
+     "accuracy": 0.7621393384940183,
+     "f1_macro": 0.7150007816008024
+    },
+    "keyboard_noise": {
+     "accuracy": 0.669247009148487,
+     "f1_macro": 0.6255051016473763
+    },
+    "repetition_noise": {
+     "accuracy": 0.7445460942997889,
+     "f1_macro": 0.6979578957760549
+    },
+    "cut_50pct": {
+     "accuracy": 0.5650950035186488,
+     "f1_macro": 0.5303726693655935
+    },
+    "cut_front": {
+     "accuracy": 0.7283603096410978,
+     "f1_macro": 0.6882186846390329
+    },
+    "cut_midword": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.5987711909984711
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 46.6
+  },
+  "lora/trunc/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7540106951871658,
+     "f1_macro": 0.6950538163336812
+    },
+    "truncation": {
+     "accuracy": 0.5962566844919787,
+     "f1_macro": 0.5482153660799676
+    }
+   },
+   "selection": 0.6216345912068244,
+   "test": {
+    "clean": {
+     "accuracy": 0.7902885292047853,
+     "f1_macro": 0.7493524077154473
+    },
+    "typos": {
+     "accuracy": 0.7178043631245602,
+     "f1_macro": 0.6657509852633259
+    },
+    "case_changes": {
+     "accuracy": 0.7902885292047853,
+     "f1_macro": 0.7493524077154473
+    },
+    "synonym_swap": {
+     "accuracy": 0.7438423645320197,
+     "f1_macro": 0.7058970878339541
+    },
+    "truncation": {
+     "accuracy": 0.6347642505277973,
+     "f1_macro": 0.5959447469534317
+    },
+    "emoji_injection": {
+     "accuracy": 0.7558057705840957,
+     "f1_macro": 0.7108481512321019
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.551710649977236
+    },
+    "repetition_noise": {
+     "accuracy": 0.7368050668543279,
+     "f1_macro": 0.6704795438399695
+    },
+    "cut_50pct": {
+     "accuracy": 0.5840957072484166,
+     "f1_macro": 0.5424424847024538
+    },
+    "cut_front": {
+     "accuracy": 0.7234342012667135,
+     "f1_macro": 0.6672115762028257
+    },
+    "cut_midword": {
+     "accuracy": 0.6418015482054891,
+     "f1_macro": 0.5988359740139393
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 73.5
+  },
+  "lora/trunc/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7486631016042781,
+     "f1_macro": 0.6906253033446784
+    },
+    "truncation": {
+     "accuracy": 0.606951871657754,
+     "f1_macro": 0.5498244829490224
+    }
+   },
+   "selection": 0.6202248931468504,
+   "test": {
+    "clean": {
+     "accuracy": 0.7952146375791695,
+     "f1_macro": 0.7543316250677587
+    },
+    "typos": {
+     "accuracy": 0.7156931738212526,
+     "f1_macro": 0.6640169422568943
+    },
+    "case_changes": {
+     "accuracy": 0.7952146375791695,
+     "f1_macro": 0.7543316250677587
+    },
+    "synonym_swap": {
+     "accuracy": 0.741027445460943,
+     "f1_macro": 0.691105969307213
+    },
+    "truncation": {
+     "accuracy": 0.625615763546798,
+     "f1_macro": 0.5911736756972974
+    },
+    "emoji_injection": {
+     "accuracy": 0.7361013370865588,
+     "f1_macro": 0.6997515643347059
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6213933849401829,
+     "f1_macro": 0.5367832479686575
+    },
+    "repetition_noise": {
+     "accuracy": 0.7178043631245602,
+     "f1_macro": 0.6509554058236832
+    },
+    "cut_50pct": {
+     "accuracy": 0.5812807881773399,
+     "f1_macro": 0.5414498736686655
+    },
+    "cut_front": {
+     "accuracy": 0.7192118226600985,
+     "f1_macro": 0.6736706834585998
+    },
+    "cut_midword": {
+     "accuracy": 0.6446164672765659,
+     "f1_macro": 0.6016090287427787
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 55.8
+  },
+  "lora/trunc/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7593582887700535,
+     "f1_macro": 0.6955224483204134
+    },
+    "truncation": {
+     "accuracy": 0.6310160427807486,
+     "f1_macro": 0.5642500979313281
+    }
+   },
+   "selection": 0.6298862731258708,
+   "test": {
+    "clean": {
+     "accuracy": 0.7698803659394793,
+     "f1_macro": 0.7211178714593955
+    },
+    "typos": {
+     "accuracy": 0.6938775510204082,
+     "f1_macro": 0.6425112331013011
+    },
+    "case_changes": {
+     "accuracy": 0.7698803659394793,
+     "f1_macro": 0.7211178714593955
+    },
+    "synonym_swap": {
+     "accuracy": 0.717100633356791,
+     "f1_macro": 0.6667123684557618
+    },
+    "truncation": {
+     "accuracy": 0.6073187895847995,
+     "f1_macro": 0.5601038332406106
+    },
+    "emoji_injection": {
+     "accuracy": 0.7628430682617875,
+     "f1_macro": 0.714730758128144
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6157635467980296,
+     "f1_macro": 0.5362579480548242
+    },
+    "repetition_noise": {
+     "accuracy": 0.6959887403237157,
+     "f1_macro": 0.627252177836983
+    },
+    "cut_50pct": {
+     "accuracy": 0.5615763546798029,
+     "f1_macro": 0.510360642748001
+    },
+    "cut_front": {
+     "accuracy": 0.6952850105559465,
+     "f1_macro": 0.6462225724450821
+    },
+    "cut_midword": {
+     "accuracy": 0.6192821956368755,
+     "f1_macro": 0.5687145159484314
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 4,
+    "trainable_params": 888580
+   },
+   "seconds": 72.2
+  },
+  "lora/trunc/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7727272727272727,
+     "f1_macro": 0.7338307804623034
+    },
+    "truncation": {
+     "accuracy": 0.606951871657754,
+     "f1_macro": 0.5768295693020768
+    }
+   },
+   "selection": 0.6553301748821901,
+   "test": {
+    "clean": {
+     "accuracy": 0.7628430682617875,
+     "f1_macro": 0.7180369804919191
+    },
+    "typos": {
+     "accuracy": 0.717100633356791,
+     "f1_macro": 0.658845747492225
+    },
+    "case_changes": {
+     "accuracy": 0.7628430682617875,
+     "f1_macro": 0.7180369804919191
+    },
+    "synonym_swap": {
+     "accuracy": 0.7297677691766362,
+     "f1_macro": 0.6866045677526454
+    },
+    "truncation": {
+     "accuracy": 0.6115411681914145,
+     "f1_macro": 0.5755303616499312
+    },
+    "emoji_injection": {
+     "accuracy": 0.7600281491907108,
+     "f1_macro": 0.7057740198862343
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6312456016889515,
+     "f1_macro": 0.5608462577809716
+    },
+    "repetition_noise": {
+     "accuracy": 0.7361013370865588,
+     "f1_macro": 0.656168997668398
+    },
+    "cut_50pct": {
+     "accuracy": 0.5665024630541872,
+     "f1_macro": 0.5387863873407973
+    },
+    "cut_front": {
+     "accuracy": 0.7002111189303307,
+     "f1_macro": 0.6411830635564341
+    },
+    "cut_midword": {
+     "accuracy": 0.6199859254046446,
+     "f1_macro": 0.5830230167070887
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 3,
+    "trainable_params": 888580
+   },
+   "seconds": 62.1
+  },
+  "lora/trunc/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.732620320855615,
+     "f1_macro": 0.6687741914563072
+    },
+    "truncation": {
+     "accuracy": 0.6310160427807486,
+     "f1_macro": 0.5854074226391233
+    }
+   },
+   "selection": 0.6270908070477152,
+   "test": {
+    "clean": {
+     "accuracy": 0.7825475017593244,
+     "f1_macro": 0.7410980422763355
+    },
+    "typos": {
+     "accuracy": 0.7361013370865588,
+     "f1_macro": 0.6946019437020081
+    },
+    "case_changes": {
+     "accuracy": 0.7825475017593244,
+     "f1_macro": 0.7410980422763355
+    },
+    "synonym_swap": {
+     "accuracy": 0.7396199859254047,
+     "f1_macro": 0.6998591591471158
+    },
+    "truncation": {
+     "accuracy": 0.613652357494722,
+     "f1_macro": 0.5671428534964886
+    },
+    "emoji_injection": {
+     "accuracy": 0.7839549612948628,
+     "f1_macro": 0.7443632691822902
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6509500351864884,
+     "f1_macro": 0.5952848358437923
+    },
+    "repetition_noise": {
+     "accuracy": 0.7199155524278676,
+     "f1_macro": 0.6652793850579728
+    },
+    "cut_50pct": {
+     "accuracy": 0.5756509500351865,
+     "f1_macro": 0.5291209024280651
+    },
+    "cut_front": {
+     "accuracy": 0.7093596059113301,
+     "f1_macro": 0.6644870590117213
+    },
+    "cut_midword": {
+     "accuracy": 0.6432090077410274,
+     "f1_macro": 0.5987526500907173
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 54.8
+  },
+  "lora/trunc_mix/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7647058823529411,
+     "f1_macro": 0.714699661813509
+    },
+    "truncation": {
+     "accuracy": 0.6203208556149733,
+     "f1_macro": 0.5766108004223591
+    }
+   },
+   "selection": 0.645655231117934,
+   "test": {
+    "clean": {
+     "accuracy": 0.7923997185080929,
+     "f1_macro": 0.7528206422028033
+    },
+    "typos": {
+     "accuracy": 0.7353976073187896,
+     "f1_macro": 0.696472218831077
+    },
+    "case_changes": {
+     "accuracy": 0.7923997185080929,
+     "f1_macro": 0.7528206422028033
+    },
+    "synonym_swap": {
+     "accuracy": 0.7551020408163265,
+     "f1_macro": 0.7183155126761012
+    },
+    "truncation": {
+     "accuracy": 0.6080225193525686,
+     "f1_macro": 0.5618972879877815
+    },
+    "emoji_injection": {
+     "accuracy": 0.7755102040816326,
+     "f1_macro": 0.7216741906614417
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6776917663617171,
+     "f1_macro": 0.6159203450111721
+    },
+    "repetition_noise": {
+     "accuracy": 0.741027445460943,
+     "f1_macro": 0.6885774624178103
+    },
+    "cut_50pct": {
+     "accuracy": 0.5650950035186488,
+     "f1_macro": 0.520174739587305
+    },
+    "cut_front": {
+     "accuracy": 0.7283603096410978,
+     "f1_macro": 0.684117745517967
+    },
+    "cut_midword": {
+     "accuracy": 0.6305418719211823,
+     "f1_macro": 0.5834773302335945
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 4,
+    "trainable_params": 888580
+   },
+   "seconds": 75.9
+  },
+  "lora/trunc_mix/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7620320855614974,
+     "f1_macro": 0.710491314471414
+    },
+    "truncation": {
+     "accuracy": 0.6443850267379679,
+     "f1_macro": 0.5950559730161658
+    }
+   },
+   "selection": 0.6527736437437899,
+   "test": {
+    "clean": {
+     "accuracy": 0.8050668543279381,
+     "f1_macro": 0.7695050571941137
+    },
+    "typos": {
+     "accuracy": 0.7361013370865588,
+     "f1_macro": 0.6870372960850001
+    },
+    "case_changes": {
+     "accuracy": 0.8050668543279381,
+     "f1_macro": 0.7695050571941137
+    },
+    "synonym_swap": {
+     "accuracy": 0.757213230119634,
+     "f1_macro": 0.7140929142934852
+    },
+    "truncation": {
+     "accuracy": 0.6396903589021815,
+     "f1_macro": 0.5961323396403619
+    },
+    "emoji_injection": {
+     "accuracy": 0.7804363124560169,
+     "f1_macro": 0.7311522129082959
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6685432793807178,
+     "f1_macro": 0.6149712353354949
+    },
+    "repetition_noise": {
+     "accuracy": 0.7431386347642506,
+     "f1_macro": 0.6855189144693303
+    },
+    "cut_50pct": {
+     "accuracy": 0.5840957072484166,
+     "f1_macro": 0.5430927863915809
+    },
+    "cut_front": {
+     "accuracy": 0.7396199859254047,
+     "f1_macro": 0.685970915397862
+    },
+    "cut_midword": {
+     "accuracy": 0.6474313863476425,
+     "f1_macro": 0.6036134859196968
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 58.9
+  },
+  "lora/trunc_mix/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7914438502673797,
+     "f1_macro": 0.7397369380877974
+    },
+    "truncation": {
+     "accuracy": 0.6203208556149733,
+     "f1_macro": 0.5717788517255917
+    }
+   },
+   "selection": 0.6557578949066946,
+   "test": {
+    "clean": {
+     "accuracy": 0.8001407459535539,
+     "f1_macro": 0.7626213474356096
+    },
+    "typos": {
+     "accuracy": 0.7346938775510204,
+     "f1_macro": 0.6946302709184735
+    },
+    "case_changes": {
+     "accuracy": 0.8001407459535539,
+     "f1_macro": 0.7626213474356096
+    },
+    "synonym_swap": {
+     "accuracy": 0.7642505277973258,
+     "f1_macro": 0.7274633146827223
+    },
+    "truncation": {
+     "accuracy": 0.6305418719211823,
+     "f1_macro": 0.5914013331498339
+    },
+    "emoji_injection": {
+     "accuracy": 0.7818437719915552,
+     "f1_macro": 0.7390566806243889
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6629134412385644,
+     "f1_macro": 0.6064125400077046
+    },
+    "repetition_noise": {
+     "accuracy": 0.7438423645320197,
+     "f1_macro": 0.6994464818792678
+    },
+    "cut_50pct": {
+     "accuracy": 0.5587614356087263,
+     "f1_macro": 0.5216851704889004
+    },
+    "cut_front": {
+     "accuracy": 0.7192118226600985,
+     "f1_macro": 0.6680358669353591
+    },
+    "cut_midword": {
+     "accuracy": 0.6460239268121042,
+     "f1_macro": 0.6076610663105142
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 5,
+    "trainable_params": 888580
+   },
+   "seconds": 84.3
+  },
+  "lora/trunc_mix/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7727272727272727,
+     "f1_macro": 0.7102197575089557
+    },
+    "truncation": {
+     "accuracy": 0.6203208556149733,
+     "f1_macro": 0.5855470184066689
+    }
+   },
+   "selection": 0.6478833879578123,
+   "test": {
+    "clean": {
+     "accuracy": 0.7938071780436312,
+     "f1_macro": 0.7511302106606776
+    },
+    "typos": {
+     "accuracy": 0.7283603096410978,
+     "f1_macro": 0.6868725627103363
+    },
+    "case_changes": {
+     "accuracy": 0.7938071780436312,
+     "f1_macro": 0.7511302106606776
+    },
+    "synonym_swap": {
+     "accuracy": 0.7614356087262492,
+     "f1_macro": 0.7226350037671414
+    },
+    "truncation": {
+     "accuracy": 0.6206896551724138,
+     "f1_macro": 0.586781451669519
+    },
+    "emoji_injection": {
+     "accuracy": 0.7684729064039408,
+     "f1_macro": 0.721593053477152
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6664320900774102,
+     "f1_macro": 0.6187497484615823
+    },
+    "repetition_noise": {
+     "accuracy": 0.7473610133708656,
+     "f1_macro": 0.6966203089213744
+    },
+    "cut_50pct": {
+     "accuracy": 0.5700211118930331,
+     "f1_macro": 0.5394316043536964
+    },
+    "cut_front": {
+     "accuracy": 0.7192118226600985,
+     "f1_macro": 0.6748721538705138
+    },
+    "cut_midword": {
+     "accuracy": 0.6425052779732583,
+     "f1_macro": 0.6065616106633188
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 4,
+    "trainable_params": 888580
+   },
+   "seconds": 75.7
+  },
+  "lora/trunc_mix/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7780748663101604,
+     "f1_macro": 0.7277813311959604
+    },
+    "truncation": {
+     "accuracy": 0.6176470588235294,
+     "f1_macro": 0.5583763743741132
+    }
+   },
+   "selection": 0.6430788527850368,
+   "test": {
+    "clean": {
+     "accuracy": 0.7923997185080929,
+     "f1_macro": 0.7515121205490973
+    },
+    "typos": {
+     "accuracy": 0.7389162561576355,
+     "f1_macro": 0.6935124616426077
+    },
+    "case_changes": {
+     "accuracy": 0.7923997185080929,
+     "f1_macro": 0.7515121205490973
+    },
+    "synonym_swap": {
+     "accuracy": 0.7494722026741731,
+     "f1_macro": 0.7067986311659418
+    },
+    "truncation": {
+     "accuracy": 0.6319493314567206,
+     "f1_macro": 0.5875369482642674
+    },
+    "emoji_injection": {
+     "accuracy": 0.7677691766361717,
+     "f1_macro": 0.7139900193720251
+    },
+    "keyboard_noise": {
+     "accuracy": 0.661505981703026,
+     "f1_macro": 0.6110155924695275
+    },
+    "repetition_noise": {
+     "accuracy": 0.7424349049964813,
+     "f1_macro": 0.6888088632176604
+    },
+    "cut_50pct": {
+     "accuracy": 0.5749472202674173,
+     "f1_macro": 0.5282691450543572
+    },
+    "cut_front": {
+     "accuracy": 0.7269528501055594,
+     "f1_macro": 0.6757804119421164
+    },
+    "cut_midword": {
+     "accuracy": 0.6403940886699507,
+     "f1_macro": 0.5900409072441843
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 60.3
+  },
+  "lora/trunc_only/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7165775401069518,
+     "f1_macro": 0.6535550248366532
+    },
+    "truncation": {
+     "accuracy": 0.6122994652406417,
+     "f1_macro": 0.5581387649557861
+    }
+   },
+   "selection": 0.5581387649557861,
+   "test": {
+    "clean": {
+     "accuracy": 0.7832512315270936,
+     "f1_macro": 0.7370095118099222
+    },
+    "typos": {
+     "accuracy": 0.7199155524278676,
+     "f1_macro": 0.668011405071384
+    },
+    "case_changes": {
+     "accuracy": 0.7832512315270936,
+     "f1_macro": 0.7370095118099222
+    },
+    "synonym_swap": {
+     "accuracy": 0.7375087966220971,
+     "f1_macro": 0.6865256106585934
+    },
+    "truncation": {
+     "accuracy": 0.6396903589021815,
+     "f1_macro": 0.593005154261182
+    },
+    "emoji_injection": {
+     "accuracy": 0.7670654468684025,
+     "f1_macro": 0.7186853063490133
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6396903589021815,
+     "f1_macro": 0.5681653163086657
+    },
+    "repetition_noise": {
+     "accuracy": 0.7297677691766362,
+     "f1_macro": 0.6629669204965629
+    },
+    "cut_50pct": {
+     "accuracy": 0.5784658691062632,
+     "f1_macro": 0.5299912246261106
+    },
+    "cut_front": {
+     "accuracy": 0.7065446868402533,
+     "f1_macro": 0.6502846155766386
+    },
+    "cut_midword": {
+     "accuracy": 0.6558761435608726,
+     "f1_macro": 0.6096409202616637
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 4,
+    "trainable_params": 888580
+   },
+   "seconds": 34.5
+  },
+  "lora/trunc_only/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7433155080213903,
+     "f1_macro": 0.6788699728596101
+    },
+    "truncation": {
+     "accuracy": 0.6122994652406417,
+     "f1_macro": 0.5566562812265451
+    }
+   },
+   "selection": 0.5566562812265451,
+   "test": {
+    "clean": {
+     "accuracy": 0.7867698803659395,
+     "f1_macro": 0.7240311236432485
+    },
+    "typos": {
+     "accuracy": 0.7276565798733287,
+     "f1_macro": 0.6477630905847205
+    },
+    "case_changes": {
+     "accuracy": 0.7867698803659395,
+     "f1_macro": 0.7240311236432485
+    },
+    "synonym_swap": {
+     "accuracy": 0.745249824067558,
+     "f1_macro": 0.6789487871964746
+    },
+    "truncation": {
+     "accuracy": 0.6361717100633357,
+     "f1_macro": 0.5897670199571152
+    },
+    "emoji_injection": {
+     "accuracy": 0.7691766361717101,
+     "f1_macro": 0.7026534099677428
+    },
+    "keyboard_noise": {
+     "accuracy": 0.645320197044335,
+     "f1_macro": 0.5562209501598898
+    },
+    "repetition_noise": {
+     "accuracy": 0.7417311752287121,
+     "f1_macro": 0.6548396251360764
+    },
+    "cut_50pct": {
+     "accuracy": 0.5770584095707249,
+     "f1_macro": 0.531147342872887
+    },
+    "cut_front": {
+     "accuracy": 0.7227304714989444,
+     "f1_macro": 0.6501905813780524
+    },
+    "cut_midword": {
+     "accuracy": 0.657283603096411,
+     "f1_macro": 0.6034968650187915
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 28.8
+  },
+  "lora/trunc_only/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7272727272727273,
+     "f1_macro": 0.6531810798543817
+    },
+    "truncation": {
+     "accuracy": 0.6310160427807486,
+     "f1_macro": 0.5646839636995445
+    }
+   },
+   "selection": 0.5646839636995445,
+   "test": {
+    "clean": {
+     "accuracy": 0.7600281491907108,
+     "f1_macro": 0.6833988187582183
+    },
+    "typos": {
+     "accuracy": 0.6917663617171006,
+     "f1_macro": 0.5824034320548336
+    },
+    "case_changes": {
+     "accuracy": 0.7600281491907108,
+     "f1_macro": 0.6833988187582183
+    },
+    "synonym_swap": {
+     "accuracy": 0.7178043631245602,
+     "f1_macro": 0.6430989307562601
+    },
+    "truncation": {
+     "accuracy": 0.64109781843772,
+     "f1_macro": 0.5715680278127308
+    },
+    "emoji_injection": {
+     "accuracy": 0.7494722026741731,
+     "f1_macro": 0.6657375063812518
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6115411681914145,
+     "f1_macro": 0.48104808224180845
+    },
+    "repetition_noise": {
+     "accuracy": 0.6959887403237157,
+     "f1_macro": 0.5810286114493209
+    },
+    "cut_50pct": {
+     "accuracy": 0.5925404644616468,
+     "f1_macro": 0.5257538755161197
+    },
+    "cut_front": {
+     "accuracy": 0.7156931738212526,
+     "f1_macro": 0.6464534898308822
+    },
+    "cut_midword": {
+     "accuracy": 0.6502463054187192,
+     "f1_macro": 0.5756310453666165
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 29.2
+  },
+  "lora/trunc_only/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7406417112299465,
+     "f1_macro": 0.6879080027877658
+    },
+    "truncation": {
+     "accuracy": 0.5855614973262032,
+     "f1_macro": 0.5421015495512399
+    }
+   },
+   "selection": 0.5421015495512399,
+   "test": {
+    "clean": {
+     "accuracy": 0.7867698803659395,
+     "f1_macro": 0.7388841516784199
+    },
+    "typos": {
+     "accuracy": 0.7283603096410978,
+     "f1_macro": 0.6613425172360792
+    },
+    "case_changes": {
+     "accuracy": 0.7867698803659395,
+     "f1_macro": 0.7388841516784199
+    },
+    "synonym_swap": {
+     "accuracy": 0.7515833919774807,
+     "f1_macro": 0.7010682492794562
+    },
+    "truncation": {
+     "accuracy": 0.6354679802955665,
+     "f1_macro": 0.5991388279901451
+    },
+    "emoji_injection": {
+     "accuracy": 0.7762139338494018,
+     "f1_macro": 0.7203290453712466
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6312456016889515,
+     "f1_macro": 0.5280113862362865
+    },
+    "repetition_noise": {
+     "accuracy": 0.7269528501055594,
+     "f1_macro": 0.6419235691664615
+    },
+    "cut_50pct": {
+     "accuracy": 0.5840957072484166,
+     "f1_macro": 0.5458728598572076
+    },
+    "cut_front": {
+     "accuracy": 0.7262491203377903,
+     "f1_macro": 0.6659864327323753
+    },
+    "cut_midword": {
+     "accuracy": 0.6488388458831809,
+     "f1_macro": 0.602981191079513
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 3,
+    "trainable_params": 888580
+   },
+   "seconds": 31.6
+  },
+  "lora/trunc_only/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7032085561497327,
+     "f1_macro": 0.6479546735099639
+    },
+    "truncation": {
+     "accuracy": 0.5962566844919787,
+     "f1_macro": 0.5426111684604797
+    }
+   },
+   "selection": 0.5426111684604797,
+   "test": {
+    "clean": {
+     "accuracy": 0.7719915552427867,
+     "f1_macro": 0.734947545995269
+    },
+    "typos": {
+     "accuracy": 0.7135819845179451,
+     "f1_macro": 0.6664618730715074
+    },
+    "case_changes": {
+     "accuracy": 0.7719915552427867,
+     "f1_macro": 0.734947545995269
+    },
+    "synonym_swap": {
+     "accuracy": 0.7339901477832512,
+     "f1_macro": 0.6871222708509348
+    },
+    "truncation": {
+     "accuracy": 0.6220971147079521,
+     "f1_macro": 0.5814061705341742
+    },
+    "emoji_injection": {
+     "accuracy": 0.7783251231527094,
+     "f1_macro": 0.7380305680027572
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.5738153652444453
+    },
+    "repetition_noise": {
+     "accuracy": 0.7213230119634061,
+     "f1_macro": 0.6724650019737415
+    },
+    "cut_50pct": {
+     "accuracy": 0.5728360309641097,
+     "f1_macro": 0.5270364981194852
+    },
+    "cut_front": {
+     "accuracy": 0.7009148486981,
+     "f1_macro": 0.645884057976708
+    },
+    "cut_midword": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.5930154034889307
+    }
+   },
+   "info": {
+    "lr": 0.0005,
+    "best_epoch": 2,
+    "trainable_params": 888580
+   },
+   "seconds": 28.6
+  },
+  "full/clean/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7994652406417112,
+     "f1_macro": 0.7526547156772748
+    },
+    "truncation": {
+     "accuracy": 0.5748663101604278,
+     "f1_macro": 0.5369305644529859
+    }
+   },
+   "selection": 0.7526547156772748,
+   "test": {
+    "clean": {
+     "accuracy": 0.8015482054890922,
+     "f1_macro": 0.7626191634053524
+    },
+    "typos": {
+     "accuracy": 0.7346938775510204,
+     "f1_macro": 0.6825828824857224
+    },
+    "case_changes": {
+     "accuracy": 0.8015482054890922,
+     "f1_macro": 0.7626191634053524
+    },
+    "synonym_swap": {
+     "accuracy": 0.7684729064039408,
+     "f1_macro": 0.7188054253774168
+    },
+    "truncation": {
+     "accuracy": 0.6270232230823364,
+     "f1_macro": 0.5880225163429764
+    },
+    "emoji_injection": {
+     "accuracy": 0.7818437719915552,
+     "f1_macro": 0.7250974306632348
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6488388458831809,
+     "f1_macro": 0.5716540853012975
+    },
+    "repetition_noise": {
+     "accuracy": 0.7346938775510204,
+     "f1_macro": 0.6613709314795129
+    },
+    "cut_50pct": {
+     "accuracy": 0.553835327234342,
+     "f1_macro": 0.5175924868329208
+    },
+    "cut_front": {
+     "accuracy": 0.7382125263898663,
+     "f1_macro": 0.6979195023144531
+    },
+    "cut_midword": {
+     "accuracy": 0.6213933849401829,
+     "f1_macro": 0.5734041275298548
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 5,
+    "trainable_params": 66956548
+   },
+   "seconds": 109.6
+  },
+  "full/clean/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.8048128342245989,
+     "f1_macro": 0.7708359181141439
+    },
+    "truncation": {
+     "accuracy": 0.5614973262032086,
+     "f1_macro": 0.5160436720084343
+    }
+   },
+   "selection": 0.7708359181141439,
+   "test": {
+    "clean": {
+     "accuracy": 0.7994370161857847,
+     "f1_macro": 0.7602168750184286
+    },
+    "typos": {
+     "accuracy": 0.7431386347642506,
+     "f1_macro": 0.7016589119727794
+    },
+    "case_changes": {
+     "accuracy": 0.7994370161857847,
+     "f1_macro": 0.7602168750184286
+    },
+    "synonym_swap": {
+     "accuracy": 0.7579169598874033,
+     "f1_macro": 0.7161832996910757
+    },
+    "truncation": {
+     "accuracy": 0.6185784658691063,
+     "f1_macro": 0.5762514430937842
+    },
+    "emoji_injection": {
+     "accuracy": 0.7874736101337086,
+     "f1_macro": 0.7427186431501781
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6671358198451794,
+     "f1_macro": 0.6173187283466699
+    },
+    "repetition_noise": {
+     "accuracy": 0.7424349049964813,
+     "f1_macro": 0.6879974095137067
+    },
+    "cut_50pct": {
+     "accuracy": 0.5482054890921886,
+     "f1_macro": 0.5108657892983471
+    },
+    "cut_front": {
+     "accuracy": 0.7346938775510204,
+     "f1_macro": 0.6914810334171777
+    },
+    "cut_midword": {
+     "accuracy": 0.6249120337790288,
+     "f1_macro": 0.5771333048031846
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 6,
+    "trainable_params": 66956548
+   },
+   "seconds": 121.7
+  },
+  "full/clean/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7994652406417112,
+     "f1_macro": 0.7504588874533391
+    },
+    "truncation": {
+     "accuracy": 0.5828877005347594,
+     "f1_macro": 0.5402873990505292
+    }
+   },
+   "selection": 0.7504588874533391,
+   "test": {
+    "clean": {
+     "accuracy": 0.8015482054890922,
+     "f1_macro": 0.7617716036906383
+    },
+    "typos": {
+     "accuracy": 0.752990851513019,
+     "f1_macro": 0.7021525441027229
+    },
+    "case_changes": {
+     "accuracy": 0.8015482054890922,
+     "f1_macro": 0.7617716036906383
+    },
+    "synonym_swap": {
+     "accuracy": 0.7712878254750176,
+     "f1_macro": 0.7252560365296926
+    },
+    "truncation": {
+     "accuracy": 0.6066150598170302,
+     "f1_macro": 0.5662125363350348
+    },
+    "emoji_injection": {
+     "accuracy": 0.7811400422237861,
+     "f1_macro": 0.7343569848980287
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6608022519352569,
+     "f1_macro": 0.5976486435771168
+    },
+    "repetition_noise": {
+     "accuracy": 0.752990851513019,
+     "f1_macro": 0.6940318998133258
+    },
+    "cut_50pct": {
+     "accuracy": 0.5432793807178043,
+     "f1_macro": 0.5065579683184374
+    },
+    "cut_front": {
+     "accuracy": 0.7346938775510204,
+     "f1_macro": 0.6884130746343748
+    },
+    "cut_midword": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.5941540796748619
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 5,
+    "trainable_params": 66956548
+   },
+   "seconds": 109.1
+  },
+  "full/clean/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7887700534759359,
+     "f1_macro": 0.7309077203855685
+    },
+    "truncation": {
+     "accuracy": 0.5748663101604278,
+     "f1_macro": 0.5263240398161346
+    }
+   },
+   "selection": 0.7309077203855685,
+   "test": {
+    "clean": {
+     "accuracy": 0.8071780436312456,
+     "f1_macro": 0.7703230310578031
+    },
+    "typos": {
+     "accuracy": 0.7501759324419423,
+     "f1_macro": 0.6914141721807132
+    },
+    "case_changes": {
+     "accuracy": 0.8071780436312456,
+     "f1_macro": 0.7703230310578031
+    },
+    "synonym_swap": {
+     "accuracy": 0.772695285010556,
+     "f1_macro": 0.7233255945804298
+    },
+    "truncation": {
+     "accuracy": 0.6206896551724138,
+     "f1_macro": 0.5766329452782099
+    },
+    "emoji_injection": {
+     "accuracy": 0.7895847994370162,
+     "f1_macro": 0.7375842501803784
+    },
+    "keyboard_noise": {
+     "accuracy": 0.657283603096411,
+     "f1_macro": 0.5699780671120389
+    },
+    "repetition_noise": {
+     "accuracy": 0.752990851513019,
+     "f1_macro": 0.6875936112604444
+    },
+    "cut_50pct": {
+     "accuracy": 0.553835327234342,
+     "f1_macro": 0.5121055485824045
+    },
+    "cut_front": {
+     "accuracy": 0.7424349049964813,
+     "f1_macro": 0.6977177433700797
+    },
+    "cut_midword": {
+     "accuracy": 0.6312456016889515,
+     "f1_macro": 0.5861896840065112
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 3,
+    "trainable_params": 66956548
+   },
+   "seconds": 85.5
+  },
+  "full/clean/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.8021390374331551,
+     "f1_macro": 0.7576504357550486
+    },
+    "truncation": {
+     "accuracy": 0.5828877005347594,
+     "f1_macro": 0.5313416614288706
+    }
+   },
+   "selection": 0.7576504357550486,
+   "test": {
+    "clean": {
+     "accuracy": 0.8029556650246306,
+     "f1_macro": 0.7635157815293303
+    },
+    "typos": {
+     "accuracy": 0.7389162561576355,
+     "f1_macro": 0.6877603959241592
+    },
+    "case_changes": {
+     "accuracy": 0.8029556650246306,
+     "f1_macro": 0.7635157815293303
+    },
+    "synonym_swap": {
+     "accuracy": 0.764954257565095,
+     "f1_macro": 0.7235706139417039
+    },
+    "truncation": {
+     "accuracy": 0.6185784658691063,
+     "f1_macro": 0.578288020690926
+    },
+    "emoji_injection": {
+     "accuracy": 0.7762139338494018,
+     "f1_macro": 0.7262720140952157
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6727656579873329,
+     "f1_macro": 0.6223325895764253
+    },
+    "repetition_noise": {
+     "accuracy": 0.7445460942997889,
+     "f1_macro": 0.680355363271383
+    },
+    "cut_50pct": {
+     "accuracy": 0.5425756509500352,
+     "f1_macro": 0.5074570190111958
+    },
+    "cut_front": {
+     "accuracy": 0.7311752287121746,
+     "f1_macro": 0.686876535274274
+    },
+    "cut_midword": {
+     "accuracy": 0.629838142153413,
+     "f1_macro": 0.5879533027839567
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 8,
+    "trainable_params": 66956548
+   },
+   "seconds": 132.7
+  },
+  "full/mix/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7727272727272727,
+     "f1_macro": 0.7239481480892886
+    },
+    "truncation": {
+     "accuracy": 0.5989304812834224,
+     "f1_macro": 0.5614338049086783
+    }
+   },
+   "selection": 0.6426909764989834,
+   "test": {
+    "clean": {
+     "accuracy": 0.7938071780436312,
+     "f1_macro": 0.7657120355327025
+    },
+    "typos": {
+     "accuracy": 0.7389162561576355,
+     "f1_macro": 0.7038914231872924
+    },
+    "case_changes": {
+     "accuracy": 0.7938071780436312,
+     "f1_macro": 0.7657120355327025
+    },
+    "synonym_swap": {
+     "accuracy": 0.7536945812807881,
+     "f1_macro": 0.7134084803981438
+    },
+    "truncation": {
+     "accuracy": 0.6073187895847995,
+     "f1_macro": 0.5748373750219796
+    },
+    "emoji_injection": {
+     "accuracy": 0.7860661505981703,
+     "f1_macro": 0.7498878110286435
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6790992258972555,
+     "f1_macro": 0.6391629932492527
+    },
+    "repetition_noise": {
+     "accuracy": 0.7508796622097115,
+     "f1_macro": 0.7067440103438998
+    },
+    "cut_50pct": {
+     "accuracy": 0.5566502463054187,
+     "f1_macro": 0.5254745189784913
+    },
+    "cut_front": {
+     "accuracy": 0.7276565798733287,
+     "f1_macro": 0.6875941654311382
+    },
+    "cut_midword": {
+     "accuracy": 0.6368754398311048,
+     "f1_macro": 0.6034600055642184
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 5,
+    "trainable_params": 66956548
+   },
+   "seconds": 201.8
+  },
+  "full/mix/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7941176470588235,
+     "f1_macro": 0.7277335705764486
+    },
+    "truncation": {
+     "accuracy": 0.6229946524064172,
+     "f1_macro": 0.5801735662917205
+    }
+   },
+   "selection": 0.6539535684340845,
+   "test": {
+    "clean": {
+     "accuracy": 0.8001407459535539,
+     "f1_macro": 0.7522662396118316
+    },
+    "typos": {
+     "accuracy": 0.7543983110485574,
+     "f1_macro": 0.7083404504072055
+    },
+    "case_changes": {
+     "accuracy": 0.8001407459535539,
+     "f1_macro": 0.7522662396118316
+    },
+    "synonym_swap": {
+     "accuracy": 0.7593244194229416,
+     "f1_macro": 0.7167416781075833
+    },
+    "truncation": {
+     "accuracy": 0.6305418719211823,
+     "f1_macro": 0.5800028513750364
+    },
+    "emoji_injection": {
+     "accuracy": 0.7959183673469388,
+     "f1_macro": 0.7463738106486393
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6868402533427164,
+     "f1_macro": 0.6367751569765144
+    },
+    "repetition_noise": {
+     "accuracy": 0.757213230119634,
+     "f1_macro": 0.705267450564731
+    },
+    "cut_50pct": {
+     "accuracy": 0.569317382125264,
+     "f1_macro": 0.520925786686729
+    },
+    "cut_front": {
+     "accuracy": 0.7368050668543279,
+     "f1_macro": 0.6843994144737864
+    },
+    "cut_midword": {
+     "accuracy": 0.6460239268121042,
+     "f1_macro": 0.5914989208348647
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 5,
+    "trainable_params": 66956548
+   },
+   "seconds": 202.0
+  },
+  "full/mix/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7754010695187166,
+     "f1_macro": 0.7256116277933591
+    },
+    "truncation": {
+     "accuracy": 0.5989304812834224,
+     "f1_macro": 0.5555433756994813
+    }
+   },
+   "selection": 0.6405775017464201,
+   "test": {
+    "clean": {
+     "accuracy": 0.7945109078114004,
+     "f1_macro": 0.749668546322058
+    },
+    "typos": {
+     "accuracy": 0.7501759324419423,
+     "f1_macro": 0.7003931853295247
+    },
+    "case_changes": {
+     "accuracy": 0.7945109078114004,
+     "f1_macro": 0.749668546322058
+    },
+    "synonym_swap": {
+     "accuracy": 0.7607318789584799,
+     "f1_macro": 0.7165986158105453
+    },
+    "truncation": {
+     "accuracy": 0.6361717100633357,
+     "f1_macro": 0.59558775954178
+    },
+    "emoji_injection": {
+     "accuracy": 0.7811400422237861,
+     "f1_macro": 0.7262595623304012
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6762843068261788,
+     "f1_macro": 0.6217258458028966
+    },
+    "repetition_noise": {
+     "accuracy": 0.7494722026741731,
+     "f1_macro": 0.6996953792821021
+    },
+    "cut_50pct": {
+     "accuracy": 0.5784658691062632,
+     "f1_macro": 0.5399623160752826
+    },
+    "cut_front": {
+     "accuracy": 0.7276565798733287,
+     "f1_macro": 0.6737084738606374
+    },
+    "cut_midword": {
+     "accuracy": 0.6439127375087966,
+     "f1_macro": 0.5952669505974629
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 3,
+    "trainable_params": 66956548
+   },
+   "seconds": 184.0
+  },
+  "full/mix/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7914438502673797,
+     "f1_macro": 0.7281429436983478
+    },
+    "truncation": {
+     "accuracy": 0.6336898395721925,
+     "f1_macro": 0.5610090548251054
+    }
+   },
+   "selection": 0.6445759992617266,
+   "test": {
+    "clean": {
+     "accuracy": 0.7959183673469388,
+     "f1_macro": 0.7449429744391649
+    },
+    "typos": {
+     "accuracy": 0.7368050668543279,
+     "f1_macro": 0.6824833456780481
+    },
+    "case_changes": {
+     "accuracy": 0.7959183673469388,
+     "f1_macro": 0.7449429744391649
+    },
+    "synonym_swap": {
+     "accuracy": 0.7607318789584799,
+     "f1_macro": 0.7038969077594951
+    },
+    "truncation": {
+     "accuracy": 0.6340605207600282,
+     "f1_macro": 0.5767535690923338
+    },
+    "emoji_injection": {
+     "accuracy": 0.784658691062632,
+     "f1_macro": 0.7183611629133834
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6643209007741028,
+     "f1_macro": 0.5801895965418513
+    },
+    "repetition_noise": {
+     "accuracy": 0.7459535538353272,
+     "f1_macro": 0.6798887174313475
+    },
+    "cut_50pct": {
+     "accuracy": 0.5826882477128783,
+     "f1_macro": 0.5295990187557224
+    },
+    "cut_front": {
+     "accuracy": 0.7445460942997889,
+     "f1_macro": 0.6934751281995997
+    },
+    "cut_midword": {
+     "accuracy": 0.6474313863476425,
+     "f1_macro": 0.5857333513931318
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 2,
+    "trainable_params": 66956548
+   },
+   "seconds": 130.9
+  },
+  "full/mix/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.767379679144385,
+     "f1_macro": 0.7278567202604465
+    },
+    "truncation": {
+     "accuracy": 0.6096256684491979,
+     "f1_macro": 0.5765002750818953
+    }
+   },
+   "selection": 0.6521784976711709,
+   "test": {
+    "clean": {
+     "accuracy": 0.8022519352568613,
+     "f1_macro": 0.7593239696085843
+    },
+    "typos": {
+     "accuracy": 0.7438423645320197,
+     "f1_macro": 0.7024572312730593
+    },
+    "case_changes": {
+     "accuracy": 0.8022519352568613,
+     "f1_macro": 0.7593239696085843
+    },
+    "synonym_swap": {
+     "accuracy": 0.7600281491907108,
+     "f1_macro": 0.7146696664061039
+    },
+    "truncation": {
+     "accuracy": 0.6192821956368755,
+     "f1_macro": 0.5845439629416618
+    },
+    "emoji_injection": {
+     "accuracy": 0.7818437719915552,
+     "f1_macro": 0.7309304870802199
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6776917663617171,
+     "f1_macro": 0.6371664049384279
+    },
+    "repetition_noise": {
+     "accuracy": 0.7551020408163265,
+     "f1_macro": 0.71321967850146
+    },
+    "cut_50pct": {
+     "accuracy": 0.5601688951442646,
+     "f1_macro": 0.52490981398382
+    },
+    "cut_front": {
+     "accuracy": 0.7438423645320197,
+     "f1_macro": 0.6953029049354396
+    },
+    "cut_midword": {
+     "accuracy": 0.6312456016889515,
+     "f1_macro": 0.5907492072604013
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 5,
+    "trainable_params": 66956548
+   },
+   "seconds": 200.8
+  },
+  "full/trunc/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7780748663101604,
+     "f1_macro": 0.7232854679235783
+    },
+    "truncation": {
+     "accuracy": 0.6203208556149733,
+     "f1_macro": 0.5735782678805802
+    }
+   },
+   "selection": 0.6484318679020793,
+   "test": {
+    "clean": {
+     "accuracy": 0.7705840957072484,
+     "f1_macro": 0.7249250572343922
+    },
+    "typos": {
+     "accuracy": 0.7100633356790992,
+     "f1_macro": 0.6640825798028541
+    },
+    "case_changes": {
+     "accuracy": 0.7705840957072484,
+     "f1_macro": 0.7249250572343922
+    },
+    "synonym_swap": {
+     "accuracy": 0.7156931738212526,
+     "f1_macro": 0.6681578465277496
+    },
+    "truncation": {
+     "accuracy": 0.6108374384236454,
+     "f1_macro": 0.5662993561863281
+    },
+    "emoji_injection": {
+     "accuracy": 0.7438423645320197,
+     "f1_macro": 0.6996275283834666
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6354679802955665,
+     "f1_macro": 0.573335546993924
+    },
+    "repetition_noise": {
+     "accuracy": 0.7178043631245602,
+     "f1_macro": 0.6597814083008506
+    },
+    "cut_50pct": {
+     "accuracy": 0.5756509500351865,
+     "f1_macro": 0.531433939474179
+    },
+    "cut_front": {
+     "accuracy": 0.7030260380014075,
+     "f1_macro": 0.6531219818869904
+    },
+    "cut_midword": {
+     "accuracy": 0.6305418719211823,
+     "f1_macro": 0.5847643864197352
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 7,
+    "trainable_params": 66956548
+   },
+   "seconds": 349.0
+  },
+  "full/trunc/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7727272727272727,
+     "f1_macro": 0.7318461247704864
+    },
+    "truncation": {
+     "accuracy": 0.6042780748663101,
+     "f1_macro": 0.5534034554381023
+    }
+   },
+   "selection": 0.6426247901042943,
+   "test": {
+    "clean": {
+     "accuracy": 0.7874736101337086,
+     "f1_macro": 0.7447018227416546
+    },
+    "typos": {
+     "accuracy": 0.7086558761435608,
+     "f1_macro": 0.6568311922666443
+    },
+    "case_changes": {
+     "accuracy": 0.7874736101337086,
+     "f1_macro": 0.7447018227416546
+    },
+    "synonym_swap": {
+     "accuracy": 0.7325826882477129,
+     "f1_macro": 0.6824789801551905
+    },
+    "truncation": {
+     "accuracy": 0.6375791695988741,
+     "f1_macro": 0.5881889604285754
+    },
+    "emoji_injection": {
+     "accuracy": 0.7698803659394793,
+     "f1_macro": 0.7143110367239337
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6347642505277973,
+     "f1_macro": 0.5687912460171218
+    },
+    "repetition_noise": {
+     "accuracy": 0.7199155524278676,
+     "f1_macro": 0.6549141546613597
+    },
+    "cut_50pct": {
+     "accuracy": 0.5679099225897255,
+     "f1_macro": 0.5253477688333816
+    },
+    "cut_front": {
+     "accuracy": 0.7072484166080225,
+     "f1_macro": 0.6581053689646761
+    },
+    "cut_midword": {
+     "accuracy": 0.6432090077410274,
+     "f1_macro": 0.5934596816123416
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 5,
+    "trainable_params": 66956548
+   },
+   "seconds": 281.7
+  },
+  "full/trunc/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7807486631016043,
+     "f1_macro": 0.7317700144206168
+    },
+    "truncation": {
+     "accuracy": 0.6310160427807486,
+     "f1_macro": 0.5840175196332623
+    }
+   },
+   "selection": 0.6578937670269396,
+   "test": {
+    "clean": {
+     "accuracy": 0.7811400422237861,
+     "f1_macro": 0.7358417274854976
+    },
+    "typos": {
+     "accuracy": 0.705137227304715,
+     "f1_macro": 0.6512856971801206
+    },
+    "case_changes": {
+     "accuracy": 0.7811400422237861,
+     "f1_macro": 0.7358417274854976
+    },
+    "synonym_swap": {
+     "accuracy": 0.7403237156931738,
+     "f1_macro": 0.6924426957722343
+    },
+    "truncation": {
+     "accuracy": 0.6319493314567206,
+     "f1_macro": 0.5893436450758498
+    },
+    "emoji_injection": {
+     "accuracy": 0.7508796622097115,
+     "f1_macro": 0.7026022054414172
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6213933849401829,
+     "f1_macro": 0.5433519330068062
+    },
+    "repetition_noise": {
+     "accuracy": 0.7100633356790992,
+     "f1_macro": 0.6455743162463625
+    },
+    "cut_50pct": {
+     "accuracy": 0.573539760731879,
+     "f1_macro": 0.5283402936307073
+    },
+    "cut_front": {
+     "accuracy": 0.712878254750176,
+     "f1_macro": 0.6609602106470569
+    },
+    "cut_midword": {
+     "accuracy": 0.6502463054187192,
+     "f1_macro": 0.6051216220152424
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 5,
+    "trainable_params": 66956548
+   },
+   "seconds": 282.5
+  },
+  "full/trunc/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7593582887700535,
+     "f1_macro": 0.7079963516846113
+    },
+    "truncation": {
+     "accuracy": 0.6122994652406417,
+     "f1_macro": 0.5722327308392883
+    }
+   },
+   "selection": 0.6401145412619498,
+   "test": {
+    "clean": {
+     "accuracy": 0.7776213933849402,
+     "f1_macro": 0.7329529819023277
+    },
+    "typos": {
+     "accuracy": 0.7213230119634061,
+     "f1_macro": 0.6755546456557732
+    },
+    "case_changes": {
+     "accuracy": 0.7776213933849402,
+     "f1_macro": 0.7329529819023277
+    },
+    "synonym_swap": {
+     "accuracy": 0.7339901477832512,
+     "f1_macro": 0.689738232427898
+    },
+    "truncation": {
+     "accuracy": 0.6220971147079521,
+     "f1_macro": 0.5828522745577382
+    },
+    "emoji_injection": {
+     "accuracy": 0.7712878254750176,
+     "f1_macro": 0.7262605055447195
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6495425756509501,
+     "f1_macro": 0.5768964283063927
+    },
+    "repetition_noise": {
+     "accuracy": 0.7339901477832512,
+     "f1_macro": 0.66951890780526
+    },
+    "cut_50pct": {
+     "accuracy": 0.5840957072484166,
+     "f1_macro": 0.5424901437806905
+    },
+    "cut_front": {
+     "accuracy": 0.7093596059113301,
+     "f1_macro": 0.6571658830272374
+    },
+    "cut_midword": {
+     "accuracy": 0.64109781843772,
+     "f1_macro": 0.601866486272366
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 8,
+    "trainable_params": 66956548
+   },
+   "seconds": 348.7
+  },
+  "full/trunc/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7566844919786097,
+     "f1_macro": 0.7028368542272768
+    },
+    "truncation": {
+     "accuracy": 0.5989304812834224,
+     "f1_macro": 0.5615518879616623
+    }
+   },
+   "selection": 0.6321943710944695,
+   "test": {
+    "clean": {
+     "accuracy": 0.7811400422237861,
+     "f1_macro": 0.741050549462357
+    },
+    "typos": {
+     "accuracy": 0.7107670654468684,
+     "f1_macro": 0.665688324330266
+    },
+    "case_changes": {
+     "accuracy": 0.7811400422237861,
+     "f1_macro": 0.741050549462357
+    },
+    "synonym_swap": {
+     "accuracy": 0.7283603096410978,
+     "f1_macro": 0.6799522337793171
+    },
+    "truncation": {
+     "accuracy": 0.6319493314567206,
+     "f1_macro": 0.5890429576459628
+    },
+    "emoji_injection": {
+     "accuracy": 0.7339901477832512,
+     "f1_macro": 0.685141413546161
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6579873328641802,
+     "f1_macro": 0.5923800131203975
+    },
+    "repetition_noise": {
+     "accuracy": 0.7311752287121746,
+     "f1_macro": 0.6677757872552155
+    },
+    "cut_50pct": {
+     "accuracy": 0.5770584095707249,
+     "f1_macro": 0.5433657606695002
+    },
+    "cut_front": {
+     "accuracy": 0.7023223082336383,
+     "f1_macro": 0.6553255661477623
+    },
+    "cut_midword": {
+     "accuracy": 0.6432090077410274,
+     "f1_macro": 0.6055657428581016
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 1,
+    "trainable_params": 66956548
+   },
+   "seconds": 147.8
+  },
+  "full/trunc_mix/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7807486631016043,
+     "f1_macro": 0.7219178786935099
+    },
+    "truncation": {
+     "accuracy": 0.6042780748663101,
+     "f1_macro": 0.5556316325756343
+    }
+   },
+   "selection": 0.6387747556345721,
+   "test": {
+    "clean": {
+     "accuracy": 0.8029556650246306,
+     "f1_macro": 0.7668998299902875
+    },
+    "typos": {
+     "accuracy": 0.7403237156931738,
+     "f1_macro": 0.701110156736442
+    },
+    "case_changes": {
+     "accuracy": 0.8029556650246306,
+     "f1_macro": 0.7668998299902875
+    },
+    "synonym_swap": {
+     "accuracy": 0.7543983110485574,
+     "f1_macro": 0.7085566631323837
+    },
+    "truncation": {
+     "accuracy": 0.6361717100633357,
+     "f1_macro": 0.6007507620396053
+    },
+    "emoji_injection": {
+     "accuracy": 0.7818437719915552,
+     "f1_macro": 0.7453599752279705
+    },
+    "keyboard_noise": {
+     "accuracy": 0.669247009148487,
+     "f1_macro": 0.6266318365968181
+    },
+    "repetition_noise": {
+     "accuracy": 0.7536945812807881,
+     "f1_macro": 0.7061007984411904
+    },
+    "cut_50pct": {
+     "accuracy": 0.5812807881773399,
+     "f1_macro": 0.5483550208211924
+    },
+    "cut_front": {
+     "accuracy": 0.7276565798733287,
+     "f1_macro": 0.6852325134819415
+    },
+    "cut_midword": {
+     "accuracy": 0.6502463054187192,
+     "f1_macro": 0.6118157378136013
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 2,
+    "trainable_params": 66956548
+   },
+   "seconds": 186.7
+  },
+  "full/trunc_mix/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7807486631016043,
+     "f1_macro": 0.7301545869706109
+    },
+    "truncation": {
+     "accuracy": 0.6122994652406417,
+     "f1_macro": 0.5662574629577714
+    }
+   },
+   "selection": 0.6482060249641911,
+   "test": {
+    "clean": {
+     "accuracy": 0.8022519352568613,
+     "f1_macro": 0.7612683874943872
+    },
+    "typos": {
+     "accuracy": 0.7508796622097115,
+     "f1_macro": 0.7081929001912559
+    },
+    "case_changes": {
+     "accuracy": 0.8022519352568613,
+     "f1_macro": 0.7612683874943872
+    },
+    "synonym_swap": {
+     "accuracy": 0.7635467980295566,
+     "f1_macro": 0.7174684280968306
+    },
+    "truncation": {
+     "accuracy": 0.633356790992259,
+     "f1_macro": 0.5868440539370638
+    },
+    "emoji_injection": {
+     "accuracy": 0.7642505277973258,
+     "f1_macro": 0.7161242573406418
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6720619282195637,
+     "f1_macro": 0.6183257932264243
+    },
+    "repetition_noise": {
+     "accuracy": 0.7515833919774807,
+     "f1_macro": 0.6969052914573662
+    },
+    "cut_50pct": {
+     "accuracy": 0.5918367346938775,
+     "f1_macro": 0.54506383008914
+    },
+    "cut_front": {
+     "accuracy": 0.7346938775510204,
+     "f1_macro": 0.6888179832606259
+    },
+    "cut_midword": {
+     "accuracy": 0.6530612244897959,
+     "f1_macro": 0.6027705636934961
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 2,
+    "trainable_params": 66956548
+   },
+   "seconds": 187.5
+  },
+  "full/trunc_mix/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7807486631016043,
+     "f1_macro": 0.7330093886468192
+    },
+    "truncation": {
+     "accuracy": 0.6203208556149733,
+     "f1_macro": 0.5695469216142484
+    }
+   },
+   "selection": 0.6512781551305338,
+   "test": {
+    "clean": {
+     "accuracy": 0.796622097114708,
+     "f1_macro": 0.7530106203072239
+    },
+    "typos": {
+     "accuracy": 0.7473610133708656,
+     "f1_macro": 0.7045684522683318
+    },
+    "case_changes": {
+     "accuracy": 0.796622097114708,
+     "f1_macro": 0.7530106203072239
+    },
+    "synonym_swap": {
+     "accuracy": 0.7579169598874033,
+     "f1_macro": 0.7102195941120066
+    },
+    "truncation": {
+     "accuracy": 0.6403940886699507,
+     "f1_macro": 0.5967006822620889
+    },
+    "emoji_injection": {
+     "accuracy": 0.7874736101337086,
+     "f1_macro": 0.741093557178116
+    },
+    "keyboard_noise": {
+     "accuracy": 0.7002111189303307,
+     "f1_macro": 0.6463868008796778
+    },
+    "repetition_noise": {
+     "accuracy": 0.7536945812807881,
+     "f1_macro": 0.7090612298436888
+    },
+    "cut_50pct": {
+     "accuracy": 0.5749472202674173,
+     "f1_macro": 0.5392888522569415
+    },
+    "cut_front": {
+     "accuracy": 0.7304714989444053,
+     "f1_macro": 0.6803106559693342
+    },
+    "cut_midword": {
+     "accuracy": 0.6558761435608726,
+     "f1_macro": 0.6093505945894797
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 8,
+    "trainable_params": 66956548
+   },
+   "seconds": 360.1
+  },
+  "full/trunc_mix/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7780748663101604,
+     "f1_macro": 0.7304985753092
+    },
+    "truncation": {
+     "accuracy": 0.6149732620320856,
+     "f1_macro": 0.5594731237375679
+    }
+   },
+   "selection": 0.644985849523384,
+   "test": {
+    "clean": {
+     "accuracy": 0.7973258268824771,
+     "f1_macro": 0.7580913997512171
+    },
+    "typos": {
+     "accuracy": 0.7417311752287121,
+     "f1_macro": 0.6980514641811721
+    },
+    "case_changes": {
+     "accuracy": 0.7973258268824771,
+     "f1_macro": 0.7580913997512171
+    },
+    "synonym_swap": {
+     "accuracy": 0.7431386347642506,
+     "f1_macro": 0.7031347449793537
+    },
+    "truncation": {
+     "accuracy": 0.6199859254046446,
+     "f1_macro": 0.5817886328663703
+    },
+    "emoji_injection": {
+     "accuracy": 0.772695285010556,
+     "f1_macro": 0.7292622278604288
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6699507389162561,
+     "f1_macro": 0.6310930191215975
+    },
+    "repetition_noise": {
+     "accuracy": 0.7565095003518649,
+     "f1_macro": 0.7094996826608031
+    },
+    "cut_50pct": {
+     "accuracy": 0.5728360309641097,
+     "f1_macro": 0.5387456643461576
+    },
+    "cut_front": {
+     "accuracy": 0.7178043631245602,
+     "f1_macro": 0.6707549034707018
+    },
+    "cut_midword": {
+     "accuracy": 0.64109781843772,
+     "f1_macro": 0.6001438007699653
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 4,
+    "trainable_params": 66956548
+   },
+   "seconds": 256.2
+  },
+  "full/trunc_mix/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7754010695187166,
+     "f1_macro": 0.7323660562490892
+    },
+    "truncation": {
+     "accuracy": 0.6417112299465241,
+     "f1_macro": 0.5916517081060884
+    }
+   },
+   "selection": 0.6620088821775888,
+   "test": {
+    "clean": {
+     "accuracy": 0.7818437719915552,
+     "f1_macro": 0.7402786021138317
+    },
+    "typos": {
+     "accuracy": 0.7283603096410978,
+     "f1_macro": 0.6867751190554017
+    },
+    "case_changes": {
+     "accuracy": 0.7818437719915552,
+     "f1_macro": 0.7402786021138317
+    },
+    "synonym_swap": {
+     "accuracy": 0.7466572836030964,
+     "f1_macro": 0.7044076009686572
+    },
+    "truncation": {
+     "accuracy": 0.6263194933145672,
+     "f1_macro": 0.5755174503379847
+    },
+    "emoji_injection": {
+     "accuracy": 0.7635467980295566,
+     "f1_macro": 0.7058757204548763
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6769880365939479,
+     "f1_macro": 0.6220436324643939
+    },
+    "repetition_noise": {
+     "accuracy": 0.7494722026741731,
+     "f1_macro": 0.6981820484480059
+    },
+    "cut_50pct": {
+     "accuracy": 0.5791695988740324,
+     "f1_macro": 0.5331272161679327
+    },
+    "cut_front": {
+     "accuracy": 0.7206192821956369,
+     "f1_macro": 0.6640357618561719
+    },
+    "cut_midword": {
+     "accuracy": 0.6439127375087966,
+     "f1_macro": 0.5893831392018642
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 7,
+    "trainable_params": 66956548
+   },
+   "seconds": 361.7
+  },
+  "full/trunc_only/42": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7540106951871658,
+     "f1_macro": 0.6932974576743928
+    },
+    "truncation": {
+     "accuracy": 0.5989304812834224,
+     "f1_macro": 0.5581253633223
+    }
+   },
+   "selection": 0.5581253633223,
+   "test": {
+    "clean": {
+     "accuracy": 0.7931034482758621,
+     "f1_macro": 0.7307096363856871
+    },
+    "typos": {
+     "accuracy": 0.7220267417311752,
+     "f1_macro": 0.6538233858115672
+    },
+    "case_changes": {
+     "accuracy": 0.7931034482758621,
+     "f1_macro": 0.7307096363856871
+    },
+    "synonym_swap": {
+     "accuracy": 0.7579169598874033,
+     "f1_macro": 0.7035270764587606
+    },
+    "truncation": {
+     "accuracy": 0.6446164672765659,
+     "f1_macro": 0.5950969639627847
+    },
+    "emoji_injection": {
+     "accuracy": 0.7705840957072484,
+     "f1_macro": 0.7067547053089338
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6432090077410274,
+     "f1_macro": 0.5603624091105804
+    },
+    "repetition_noise": {
+     "accuracy": 0.7501759324419423,
+     "f1_macro": 0.6695852353742289
+    },
+    "cut_50pct": {
+     "accuracy": 0.5847994370161858,
+     "f1_macro": 0.5412651697097859
+    },
+    "cut_front": {
+     "accuracy": 0.7234342012667135,
+     "f1_macro": 0.6664027867356245
+    },
+    "cut_midword": {
+     "accuracy": 0.657283603096411,
+     "f1_macro": 0.6064986398769072
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 3,
+    "trainable_params": 66956548
+   },
+   "seconds": 82.1
+  },
+  "full/trunc_only/43": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7566844919786097,
+     "f1_macro": 0.7084122679703613
+    },
+    "truncation": {
+     "accuracy": 0.6176470588235294,
+     "f1_macro": 0.5711260659717183
+    }
+   },
+   "selection": 0.5711260659717183,
+   "test": {
+    "clean": {
+     "accuracy": 0.7684729064039408,
+     "f1_macro": 0.7193707661498179
+    },
+    "typos": {
+     "accuracy": 0.7037297677691766,
+     "f1_macro": 0.6500463921668796
+    },
+    "case_changes": {
+     "accuracy": 0.7684729064039408,
+     "f1_macro": 0.7193707661498179
+    },
+    "synonym_swap": {
+     "accuracy": 0.7234342012667135,
+     "f1_macro": 0.6742237827308553
+    },
+    "truncation": {
+     "accuracy": 0.6326530612244898,
+     "f1_macro": 0.5910971478183897
+    },
+    "emoji_injection": {
+     "accuracy": 0.7304714989444053,
+     "f1_macro": 0.6915836253183016
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6157635467980296,
+     "f1_macro": 0.5491525708735023
+    },
+    "repetition_noise": {
+     "accuracy": 0.7220267417311752,
+     "f1_macro": 0.6602132339551194
+    },
+    "cut_50pct": {
+     "accuracy": 0.5679099225897255,
+     "f1_macro": 0.5235936014076096
+    },
+    "cut_front": {
+     "accuracy": 0.7002111189303307,
+     "f1_macro": 0.6479322542881865
+    },
+    "cut_midword": {
+     "accuracy": 0.6474313863476425,
+     "f1_macro": 0.6031199568395905
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 7,
+    "trainable_params": 66956548
+   },
+   "seconds": 127.4
+  },
+  "full/trunc_only/44": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7165775401069518,
+     "f1_macro": 0.6616427961775592
+    },
+    "truncation": {
+     "accuracy": 0.6283422459893048,
+     "f1_macro": 0.5772120472120472
+    }
+   },
+   "selection": 0.5772120472120472,
+   "test": {
+    "clean": {
+     "accuracy": 0.7797325826882477,
+     "f1_macro": 0.7373312175562965
+    },
+    "typos": {
+     "accuracy": 0.7185080928923293,
+     "f1_macro": 0.6624039532255769
+    },
+    "case_changes": {
+     "accuracy": 0.7797325826882477,
+     "f1_macro": 0.7373312175562965
+    },
+    "synonym_swap": {
+     "accuracy": 0.7438423645320197,
+     "f1_macro": 0.6959552977347705
+    },
+    "truncation": {
+     "accuracy": 0.6481351161154116,
+     "f1_macro": 0.6104951286866397
+    },
+    "emoji_injection": {
+     "accuracy": 0.764954257565095,
+     "f1_macro": 0.7125703407180934
+    },
+    "keyboard_noise": {
+     "accuracy": 0.633356790992259,
+     "f1_macro": 0.5687217586758058
+    },
+    "repetition_noise": {
+     "accuracy": 0.7241379310344828,
+     "f1_macro": 0.6568205995308206
+    },
+    "cut_50pct": {
+     "accuracy": 0.5995777621393384,
+     "f1_macro": 0.5611315342526452
+    },
+    "cut_front": {
+     "accuracy": 0.7100633356790992,
+     "f1_macro": 0.6573056443140712
+    },
+    "cut_midword": {
+     "accuracy": 0.6586910626319493,
+     "f1_macro": 0.6152346365048964
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 3,
+    "trainable_params": 66956548
+   },
+   "seconds": 82.8
+  },
+  "full/trunc_only/45": {
+   "val": {
+    "clean": {
+     "accuracy": 0.7406417112299465,
+     "f1_macro": 0.6966974129324062
+    },
+    "truncation": {
+     "accuracy": 0.6149732620320856,
+     "f1_macro": 0.5749594956325725
+    }
+   },
+   "selection": 0.5749594956325725,
+   "test": {
+    "clean": {
+     "accuracy": 0.7860661505981703,
+     "f1_macro": 0.7401000620169693
+    },
+    "typos": {
+     "accuracy": 0.717100633356791,
+     "f1_macro": 0.6626951914269584
+    },
+    "case_changes": {
+     "accuracy": 0.7860661505981703,
+     "f1_macro": 0.7401000620169693
+    },
+    "synonym_swap": {
+     "accuracy": 0.7396199859254047,
+     "f1_macro": 0.6921263755706027
+    },
+    "truncation": {
+     "accuracy": 0.6340605207600282,
+     "f1_macro": 0.5866671171581219
+    },
+    "emoji_injection": {
+     "accuracy": 0.7895847994370162,
+     "f1_macro": 0.741945626329084
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6432090077410274,
+     "f1_macro": 0.5722272833629004
+    },
+    "repetition_noise": {
+     "accuracy": 0.7325826882477129,
+     "f1_macro": 0.6687644215546518
+    },
+    "cut_50pct": {
+     "accuracy": 0.5784658691062632,
+     "f1_macro": 0.5372185022779288
+    },
+    "cut_front": {
+     "accuracy": 0.7213230119634061,
+     "f1_macro": 0.6676968455574177
+    },
+    "cut_midword": {
+     "accuracy": 0.6544686840253343,
+     "f1_macro": 0.6082325160318314
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 4,
+    "trainable_params": 66956548
+   },
+   "seconds": 94.3
+  },
+  "full/trunc_only/46": {
+   "val": {
+    "clean": {
+     "accuracy": 0.732620320855615,
+     "f1_macro": 0.6769024095210097
+    },
+    "truncation": {
+     "accuracy": 0.6149732620320856,
+     "f1_macro": 0.5699059025332252
+    }
+   },
+   "selection": 0.5699059025332252,
+   "test": {
+    "clean": {
+     "accuracy": 0.7691766361717101,
+     "f1_macro": 0.7206622759704291
+    },
+    "typos": {
+     "accuracy": 0.7135819845179451,
+     "f1_macro": 0.6578626118582892
+    },
+    "case_changes": {
+     "accuracy": 0.7691766361717101,
+     "f1_macro": 0.7206622759704291
+    },
+    "synonym_swap": {
+     "accuracy": 0.7396199859254047,
+     "f1_macro": 0.6854846188797057
+    },
+    "truncation": {
+     "accuracy": 0.6291344123856439,
+     "f1_macro": 0.5901945101639864
+    },
+    "emoji_injection": {
+     "accuracy": 0.7199155524278676,
+     "f1_macro": 0.6769398006899306
+    },
+    "keyboard_noise": {
+     "accuracy": 0.6340605207600282,
+     "f1_macro": 0.5721637413334589
+    },
+    "repetition_noise": {
+     "accuracy": 0.7297677691766362,
+     "f1_macro": 0.6638653553798967
+    },
+    "cut_50pct": {
+     "accuracy": 0.5650950035186488,
+     "f1_macro": 0.5263160610933497
+    },
+    "cut_front": {
+     "accuracy": 0.697396199859254,
+     "f1_macro": 0.6460175186381456
+    },
+    "cut_midword": {
+     "accuracy": 0.6418015482054891,
+     "f1_macro": 0.5984837799171876
+    }
+   },
+   "info": {
+    "lr": 2e-05,
+    "best_epoch": 5,
+    "trainable_params": 66956548
+   },
+   "seconds": 104.5
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "model": "distilbert-base-uncased",
+  "type": "baseline_random_head",
+  "total_params": 66956548,
+  "metrics": {
+    "accuracy": 0.24841660802251936,
+    "f1_macro": 0.14268562285637545,
+    "f1_weighted": 0.134462962863662,
+    "per_class": {
+      "anger": {
+        "precision": 0.2328767123287671,
+        "recall": 0.03046594982078853,
+        "f1": 0.05388272583201268,
+        "support": 558
+      },
+      "joy": {
+        "precision": 0.2598551890587289,
+        "recall": 0.9022346368715084,
+        "f1": 0.40349781386633354,
+        "support": 358
+      },
+      "optimism": {
+        "precision": 0.12222222222222222,
+        "recall": 0.08943089430894309,
+        "f1": 0.10328638497652583,
+        "support": 123
+      },
+      "sadness": {
+        "precision": 0.13333333333333333,
+        "recall": 0.005235602094240838,
+        "f1": 0.010075566750629723,
+        "support": 382
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "clean_accuracy": 0.8043631245601689,
+  "clean_f1_macro": 0.7673390133113858,
+  "perturbation_ranking": [
+    {
+      "name": "truncation",
+      "accuracy_drop": 0.19352568613652354,
+      "f1_drop": 0.19693669334820596,
+      "accuracy": 0.6108374384236454,
+      "f1_macro": 0.5704023199631798
+    },
+    {
+      "name": "keyboard_noise",
+      "accuracy_drop": 0.14074595355383535,
+      "f1_drop": 0.1667031072475451,
+      "accuracy": 0.6636171710063336,
+      "f1_macro": 0.6006359060638407
+    },
+    {
+      "name": "repetition_noise",
+      "accuracy_drop": 0.06685432793807178,
+      "f1_drop": 0.09490419495063596,
+      "accuracy": 0.7375087966220971,
+      "f1_macro": 0.6724348183607498
+    },
+    {
+      "name": "typos",
+      "accuracy_drop": 0.05840957072484165,
+      "f1_drop": 0.060145837352837184,
+      "accuracy": 0.7459535538353272,
+      "f1_macro": 0.7071931759585486
+    },
+    {
+      "name": "synonym_swap",
+      "accuracy_drop": 0.03800140745953551,
+      "f1_drop": 0.042941818755049654,
+      "accuracy": 0.7663617171006334,
+      "f1_macro": 0.7243971945563361
+    },
+    {
+      "name": "emoji_injection",
+      "accuracy_drop": 0.013370865587614356,
+      "f1_drop": 0.027337277384236636,
+      "accuracy": 0.7909922589725545,
+      "f1_macro": 0.7400017359271491
+    },
+    {
+      "name": "case_changes",
+      "accuracy_drop": 0.0,
+      "f1_drop": 0.0,
+      "accuracy": 0.8043631245601689,
+      "f1_macro": 0.7673390133113858
+    }
+  ],
+  "per_class_vulnerabilities": {
+    "anger": {
+      "clean_f1": 0.8617305976806423,
+      "most_vulnerable_to": "truncation",
+      "worst_f1_drop": 0.17875787896004025
+    },
+    "joy": {
+      "clean_f1": 0.8082758620689655,
+      "most_vulnerable_to": "truncation",
+      "worst_f1_drop": 0.16686172065482408
+    },
+    "optimism": {
+      "clean_f1": 0.6260162601626016,
+      "most_vulnerable_to": "keyboard_noise",
+      "worst_f1_drop": 0.22371740958788894
+    },
+    "sadness": {
+      "clean_f1": 0.7733333333333333,
+      "most_vulnerable_to": "truncation",
+      "worst_f1_drop": 0.22160919540229884
+    }
+  }
+}
